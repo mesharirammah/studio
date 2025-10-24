@@ -64,7 +64,7 @@ export default function RootLayout({
                 <SheetHeader className="p-6 flex-row justify-between items-center border-b border-primary/20">
                    <Link href="/" onClick={() => setOpen(false)}>
                       <Image
-                        src="https://i.ibb.co/DPsrjcrN/Blue-and-Orange-Circle-Icon-Business-Logo.jpg"
+                        src="https://i.ibb.co/S4PyBSQH/Blue-and-Orange-Circle-Icon-Business-Logo.png"
                         alt="Masar Flow Logo"
                         width={100}
                         height={100}
