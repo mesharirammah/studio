@@ -33,16 +33,16 @@ export default function RootLayout({
             />
           </Link>
           <nav className="flex gap-[25px]">
-            <Link href="/" className="text-white no-underline hover:text-accent transition-colors">
+            <Link href="/" className="text-white no-underline hover:text-primary transition-colors">
               الرئيسية
             </Link>
-            <Link href="/services" className="text-white no-underline hover:text-accent transition-colors">
+            <Link href="/services" className="text-white no-underline hover:text-primary transition-colors">
               خدماتنا
             </Link>
-            <a href="/#about-us" className="text-white no-underline hover:text-accent transition-colors">
+            <a href="/#about-us" className="text-white no-underline hover:text-primary transition-colors">
               من نحن
             </a>
-            <a href="/#contact" className="text-white no-underline hover:text-accent transition-colors">
+            <a href="/#contact" className="text-white no-underline hover:text-primary transition-colors">
               اتصل بنا
             </a>
           </nav>
