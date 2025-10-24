@@ -168,7 +168,7 @@ export default function Home() {
           </p>
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
-          <div className="space-y-8">
+          <div className="lg:order-last space-y-8">
             <div className="flex items-start gap-4">
               <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
                 <BarChart className="w-6 h-6 text-primary" />
@@ -206,13 +206,13 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div className="flex justify-center items-center">
+          <div className="flex justify-center items-center max-w-[450px] mx-auto">
              <Image
                 src="https://i.ibb.co/dwDjMxRX/image.png"
-                alt="Methodology"
+                alt="Masar Flow Methodology"
                 width={500}
                 height={500}
-                className="rounded-lg shadow-lg"
+                className="rounded-lg shadow-lg w-full"
               />
           </div>
         </div>
