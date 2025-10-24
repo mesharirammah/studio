@@ -1,7 +1,7 @@
 
 import { Button } from '@/components/ui/button';
 import { HeroSlideshow } from '@/components/hero-slideshow';
-import { Bot, BrainCircuit, Puzzle, ClipboardList, XCircle, CheckCircle2, BarChart, Boxes, Smile, Database } from 'lucide-react';
+import { Bot, BrainCircuit, Puzzle, ClipboardList, XCircle, CheckCircle2, BarChart, Boxes, Smile, Database, Cpu, Users, Handshake } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 
@@ -126,27 +126,27 @@ export default function Home() {
         <div className="max-w-6xl mx-auto border border-border rounded-lg overflow-hidden shadow-lg">
           <div className="grid grid-cols-2 bg-card">
             <div className="p-4">
-              <h3 className="text-xl font-bold text-green-600 flex items-center justify-center gap-2">
-                <CheckCircle2 className="text-green-600" />
-                الحل (مع مسار فلو)
+              <h3 className="text-xl font-bold text-red-600 flex items-center justify-center gap-2">
+                <XCircle className="text-red-600" />
+                المشكلة التقليدية
               </h3>
             </div>
             <div className="p-4 border-r border-border">
-              <h3 className="text-xl font-bold text-red-600 flex items-center justify-center gap-2">
-                <XCircle className="text-red-600" />
-                المشكلة (بدوننا)
+              <h3 className="text-xl font-bold text-green-600 flex items-center justify-center gap-2">
+                <CheckCircle2 className="text-green-600" />
+                الحل مع مسار فلو
               </h3>
             </div>
           </div>
           {comparisonData.map((item, index) => (
             <div key={index} className={`grid grid-cols-2 ${index % 2 === 0 ? 'bg-card' : 'bg-background'}`}>
               <div className="p-4 flex items-center gap-3">
-                <CheckCircle2 className="h-5 w-5 text-green-500 flex-shrink-0" />
-                <p>{item.solution}</p>
-              </div>
-              <div className="p-4 border-r border-border flex items-center gap-3">
                 <XCircle className="h-5 w-5 text-red-500 flex-shrink-0" />
                 <p>{item.problem}</p>
+              </div>
+              <div className="p-4 border-r border-border flex items-center gap-3">
+                <CheckCircle2 className="h-5 w-5 text-green-500 flex-shrink-0" />
+                <p>{item.solution}</p>
               </div>
             </div>
           ))}
@@ -218,16 +218,61 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="about-us" className="py-20 px-[5%] bg-secondary">
+      <section id="about-us" className="py-20 px-[5%] bg-white">
         <div className="text-center">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">من نحن</h2>
-          <p className="mt-4 text-muted-foreground max-w-3xl mx-auto">
-            نحن فريق من المبدعين والمطورين الذين يسعون لتقديم أفضل الحلول الرقمية لعملائنا. شغفنا هو تحويل الأفكار إلى واقع ملموس.
-          </p>
+            <h2 className="text-3xl md:text-4xl font-bold font-headline text-gray-800">
+                شغفنا هو تبسيط تعقيدات عملك
+            </h2>
+            <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
+                تأسست 'مسار فلو' من شغف حقيقي بمساعدة الشركات على التحرر من العمليات الروتينية والتركيز على الابتكار. أنا هنا لأكون شريكك التقني الذي يفهم رؤيتك ويحولها إلى نظام عمل انسيابي وذكي.
+            </p>
         </div>
-      </section>
 
-      <section id="contact" className="py-20 px-[5%] bg-background">
+        <div className="max-w-4xl mx-auto mt-16 space-y-12">
+            <div className="flex items-center gap-8 md:gap-12">
+                <div className="text-primary flex-shrink-0">
+                    <Cpu size={48} />
+                </div>
+                <div>
+                    <h3 className="text-2xl font-bold font-headline text-gray-800 mb-2">أدوات للتمكين، لا للاستبدال</h3>
+                    <p className="text-gray-600">
+                        نؤمن بأن الأتمتة والذكاء الاصطناعي هي أدوات لتمكين فريقك، وليست بديلاً عنه. هدفنا هو تحرير طاقاتهم الإبداعية من خلال التخلص من المهام المتكررة، مما يفتح المجال أمام النمو الحقيقي.
+                    </p>
+                </div>
+            </div>
+
+            <div className="flex items-center gap-8 md:gap-12 flex-row-reverse">
+                <div className="text-primary flex-shrink-0">
+                    <Users size={48} />
+                </div>
+                <div className="text-right">
+                    <h3 className="text-2xl font-bold font-headline text-gray-800 mb-2">نعمل معك مباشرة</h3>
+                    <p className="text-gray-600">
+                        أعمل معك شخصياً لفهم تحدياتك الفريدة وأهدافك. لا توجد حلول جاهزة هنا، بل استراتيجيات مخصصة مصممة لتناسب احتياجات عملك بدقة.
+                    </p>
+                </div>
+            </div>
+
+            <div className="flex items-center gap-8 md:gap-12">
+                <div className="text-primary flex-shrink-0">
+                    <Handshake size={48} />
+                </div>
+                <div>
+                    <h3 className="text-2xl font-bold font-headline text-gray-800 mb-2">أكثر من مجرد أنظمة</h3>
+                    <p className="text-gray-600">
+                        هدفي ليس فقط بناء الأنظمة، بل بناء شراكة حقيقية. أقدم لك الدعم والاستشارة المستمرة لضمان أن الحلول التي نطورها تنمو وتتكيف مع تطور أعمالك.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div className="text-center mt-20">
+            <p className="font-bold text-xl text-gray-800">مشاري الرماح</p>
+            <p className="text-gray-500">مؤسس مسار فلو</p>
+        </div>
+    </section>
+
+      <section id="contact" className="py-20 px-[5%] bg-secondary">
         <div className="text-center">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">اتصل بنا</h2>
           <p className="mt-4 text-muted-foreground max-w-3xl mx-auto">
