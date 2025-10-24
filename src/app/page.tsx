@@ -1,7 +1,7 @@
 
 import { Button } from '@/components/ui/button';
 import { HeroSlideshow } from '@/components/hero-slideshow';
-import { Bot, BrainCircuit, Puzzle, ClipboardList } from 'lucide-react';
+import { Bot, BrainCircuit, Puzzle, ClipboardList, XCircle, CheckCircle2 } from 'lucide-react';
 import Link from 'next/link';
 
 export default function Home() {
@@ -17,6 +17,41 @@ export default function Home() {
     {
       src: 'https://i.ibb.co/KjXtckCg/hero-ai-jpg.jpg',
       alt: 'AI',
+    },
+  ];
+
+  const comparisonData = [
+    {
+      problem: "المهام اليدوية تستهلك وقت الموظفين",
+      solution: "أتمتة المهام اليومية وتوفير وقت الفريق",
+    },
+    {
+      problem: "الرسائل تضيع والعملاء يتسربون",
+      solution: "روبوتات محادثة ذكية ترد مباشر وتتابع العملاء",
+    },
+    {
+      problem: "عمليات مشتتة ومكررة بين الفريق",
+      solution: "سير عمل ذكي ومتكامل يربط بين جميع الأدوات",
+    },
+    {
+      problem: "صعوبة في توليد محتوى تسويقي فعال",
+      solution: "إنشاء محتوى جذاب باستخدام أدوات الذكاء الاصطناعي",
+    },
+    {
+      problem: "مشاكل في متابعة العملاء المحتملين",
+      solution: "نظام متابعة أوتوماتيكي يرسل عروض وتنبيهات",
+    },
+    {
+      problem: "نقص في تحليل البيانات الدقيقة",
+      solution: "تقارير لحظية تساعد في اتخاذ القرارات أسرع",
+    },
+    {
+      problem: "حاجتك لتوظيف موظفين جدد",
+      solution: "أتمتة تغنيك عن التوسع غير الضروري للفريق",
+    },
+    {
+      problem: "إعلانات غير فعالة وتكاليف عالية",
+      solution: "نظام ذكي يستهدف العملاء المحتملين تلقائياً ويقلل التكاليف",
     },
   ];
 
@@ -81,7 +116,43 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="about-us" className="py-20 px-[5%] bg-secondary">
+      <section id="comparison" className="py-20 px-[5%] bg-secondary">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">
+            قبل وبعد: كيف نغير طريقة عملك
+          </h2>
+        </div>
+        <div className="max-w-6xl mx-auto border border-border rounded-lg overflow-hidden shadow-lg">
+          <div className="grid grid-cols-2 bg-card">
+            <div className="p-4 border-l border-border">
+              <h3 className="text-xl font-bold text-primary flex items-center justify-center gap-2">
+                <CheckCircle2 className="text-blue-500" />
+                الحل (مع مسار فلو)
+              </h3>
+            </div>
+            <div className="p-4">
+              <h3 className="text-xl font-bold text-destructive flex items-center justify-center gap-2">
+                <XCircle className="text-red-500" />
+                المشكلة (بدوننا)
+              </h3>
+            </div>
+          </div>
+          {comparisonData.map((item, index) => (
+            <div key={index} className={`grid grid-cols-2 ${index % 2 === 0 ? 'bg-card' : 'bg-background'}`}>
+              <div className="p-4 border-l border-border flex items-center gap-3">
+                <CheckCircle2 className="h-5 w-5 text-green-500 flex-shrink-0" />
+                <p>{item.solution}</p>
+              </div>
+              <div className="p-4 flex items-center gap-3">
+                <XCircle className="h-5 w-5 text-red-500 flex-shrink-0" />
+                <p>{item.problem}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="about-us" className="py-20 px-[5%] bg-background">
         <div className="text-center">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">من نحن</h2>
           <p className="mt-4 text-muted-foreground max-w-3xl mx-auto">
@@ -90,13 +161,13 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="contact" className="py-20 px-[5%] bg-background">
+      <section id="contact" className="py-20 px-[5%] bg-secondary">
         <div className="text-center">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">اتصل بنا</h2>
           <p className="mt-4 text-muted-foreground max-w-3xl mx-auto">
             هل لديك فكرة مشروع؟ تواصل معنا اليوم لبدء المحادثة.
           </p>
-           <Button variant="outline" className="mt-8">
+           <Button variant="outline" className="mt-8 border-primary text-primary hover:bg-primary/5">
             تواصل معنا الآن
           </Button>
         </div>
