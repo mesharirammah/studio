@@ -1,8 +1,7 @@
 
 import { Button } from '@/components/ui/button';
 import { HeroSlideshow } from '@/components/hero-slideshow';
-import { BsRobot, BsPuzzle, BsClipboardData } from 'react-icons/bs';
-import { FaBrain } from 'react-icons/fa';
+import { Bot, BrainCircuit, Puzzle, ClipboardList } from 'lucide-react';
 
 export default function Home() {
   const heroImages = [
@@ -46,29 +45,29 @@ export default function Home() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
-            <div className="w-16 h-16 rounded-full bg-primary mx-auto mb-6 flex items-center justify-center">
-              <BsRobot className="text-white text-3xl" />
+            <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/20 text-primary mx-auto mb-6 flex items-center justify-center">
+              <Bot className="w-8 h-8" />
             </div>
             <h3 className="text-xl font-bold font-headline mb-3">الأتمتة الذكية</h3>
             <p className="text-muted-foreground">نحول عملياتك اليدوية المتكررة إلى عمليات مؤتمتة بالكامل، مما يحرر وقت فريقك للتركيز على المهام الاستراتيجية.</p>
           </div>
           <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
-            <div className="w-16 h-16 rounded-full bg-primary mx-auto mb-6 flex items-center justify-center">
-              <FaBrain className="text-white text-3xl" />
+            <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/20 text-primary mx-auto mb-6 flex items-center justify-center">
+              <BrainCircuit className="w-8 h-8" />
             </div>
             <h3 className="text-xl font-bold font-headline mb-3">الذكاء الاصطناعي التطبيقي</h3>
             <p className="text-muted-foreground">نضع قوة الذكاء الاصطناعي بين يديك لتحليل البيانات، اتخاذ قرارات أفضل، وتقديم تجارب مخصصة لعملائك.</p>
           </div>
           <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
-            <div className="w-16 h-16 rounded-full bg-primary mx-auto mb-6 flex items-center justify-center">
-              <BsPuzzle className="text-white text-3xl" />
+            <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/20 text-primary mx-auto mb-6 flex items-center justify-center">
+              <Puzzle className="w-8 h-8" />
             </div>
             <h3 className="text-xl font-bold font-headline mb-3">تصميم الأنظمة والتكامل</h3>
             <p className="text-muted-foreground">نصمم لك المركز الرئيسي لعملياتك الرقمية، ونربط جميع أنظمتك وتطبيقاتك في منصة واحدة متكاملة وسهلة الاستخدام.</p>
           </div>
           <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
-            <div className="w-16 h-16 rounded-full bg-primary mx-auto mb-6 flex items-center justify-center">
-              <BsClipboardData className="text-white text-3xl" />
+            <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/20 text-primary mx-auto mb-6 flex items-center justify-center">
+              <ClipboardList className="w-8 h-8" />
             </div>
             <h3 className="text-xl font-bold font-headline mb-3">الاستشارات الاستراتيجية</h3>
             <p className="text-muted-foreground">نبدأ بفهم عمق أهدافك وتحدياتك لنقدم لك استراتيجية رقمية مخصصة تضمن تحقيق أفضل النتائج.</p>
