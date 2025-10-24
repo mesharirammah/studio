@@ -44,28 +44,28 @@ export default function Home() {
           </h2>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
+          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center transition-transform duration-300 ease-in-out hover:scale-105">
             <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/20 text-primary mx-auto mb-6 flex items-center justify-center">
               <Bot className="w-8 h-8" />
             </div>
             <h3 className="text-xl font-bold font-headline mb-3">الأتمتة الذكية</h3>
             <p className="text-muted-foreground">نحول عملياتك اليدوية المتكررة إلى عمليات مؤتمتة بالكامل، مما يحرر وقت فريقك للتركيز على المهام الاستراتيجية.</p>
           </div>
-          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
+          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center transition-transform duration-300 ease-in-out hover:scale-105">
             <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/20 text-primary mx-auto mb-6 flex items-center justify-center">
               <BrainCircuit className="w-8 h-8" />
             </div>
             <h3 className="text-xl font-bold font-headline mb-3">الذكاء الاصطناعي التطبيقي</h3>
             <p className="text-muted-foreground">نضع قوة الذكاء الاصطناعي بين يديك لتحليل البيانات، اتخاذ قرارات أفضل، وتقديم تجارب مخصصة لعملائك.</p>
           </div>
-          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
+          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center transition-transform duration-300 ease-in-out hover:scale-105">
             <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/20 text-primary mx-auto mb-6 flex items-center justify-center">
               <Puzzle className="w-8 h-8" />
             </div>
             <h3 className="text-xl font-bold font-headline mb-3">تصميم الأنظمة والتكامل</h3>
             <p className="text-muted-foreground">نصمم لك المركز الرئيسي لعملياتك الرقمية، ونربط جميع أنظمتك وتطبيقاتك في منصة واحدة متكاملة وسهلة الاستخدام.</p>
           </div>
-          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
+          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center transition-transform duration-300 ease-in-out hover:scale-105">
             <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/20 text-primary mx-auto mb-6 flex items-center justify-center">
               <ClipboardList className="w-8 h-8" />
             </div>
