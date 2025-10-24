@@ -1,33 +1,36 @@
-import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { HeroSlideshow } from '@/components/hero-slideshow';
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
+  const heroImages = [
+    {
+      src: 'https://i.ibb.co/zHh55nJL/hero-integration-jpg.jpg',
+      alt: 'Integration',
+    },
+    {
+      src: 'https://i.ibb.co/TMV1T8gD/hero-automation-jpg.jpg',
+      alt: 'Automation',
+    },
+    {
+      src: 'https://i.ibb.co/KjXtckCg/hero-ai-jpg.jpg',
+      alt: 'AI',
+    },
+  ];
 
   return (
     <main className="text-foreground">
       <section className="relative h-screen w-full flex items-center justify-center text-center text-white">
-        {heroImage && (
-            <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
-            fill
-            className="object-cover z-0"
-            data-ai-hint={heroImage.imageHint}
-            priority
-            />
-        )}
+        <HeroSlideshow images={heroImages} />
         <div className="absolute inset-0 bg-black/60 z-10" />
         <div className="relative z-20 px-4">
           <h1 className="text-4xl md:text-6xl font-bold font-headline">
-            مسار فلو - Masar Flow
+            نظام عملك الجديد. أكثر ذكاءً، وأقل تعقيداً.
           </h1>
-          <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto">
-            نحن نرسم مسارك نحو التميز الرقمي، ونقدم حلولاً مبتكرة لنمو أعمالك.
+          <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto">
+            مهمتنا في "مسار فلو" هي تحويل "المسارات" المعقدة إلى "انسيابية" حقيقية. نستخدم الأتمتة والذكاء الاصطناعي لربط أنظمتك الرقمية وبناء مسارات عمل ذكية
           </p>
-          <Button asChild size="lg" className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90">
-            <a href="#contact">ابدأ رحلتك معنا</a>
+          <Button asChild size="lg" className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90">
+            <a href="#contact">احجز استشارة استراتيجية مجانية</a>
           </Button>
         </div>
       </section>
