@@ -11,6 +11,7 @@ import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle } from '@/co
 import { Menu, X } from 'lucide-react';
 import React from 'react';
 import { Separator } from '@/components/ui/separator';
+import { cn } from '@/lib/utils';
 
 
 export default function RootLayout({
@@ -19,12 +20,28 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const [open, setOpen] = React.useState(false);
+  const [isScrolled, setIsScrolled] = React.useState(false);
+
+  React.useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 50);
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, []);
+
   return (
     <html lang="ar" dir="rtl">
       <head>
       </head>
       <body className="font-body antialiased bg-background">
-        <header className="absolute top-0 left-0 w-full bg-transparent py-4 px-[5%] z-50 flex justify-between items-center">
+        <header className={cn(
+          "fixed top-0 left-0 w-full bg-transparent py-4 px-[5%] z-50 flex justify-between items-center transition-colors duration-300 ease-in-out",
+          isScrolled && "header-scrolled"
+        )}>
           <Link href="/">
             <Image
               src="https://i.ibb.co/4gRyhq0D/logo.png"
