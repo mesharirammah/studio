@@ -72,7 +72,7 @@ export default function RootLayout({
                     </Link>
                     <SheetTitle className="sr-only">Menu</SheetTitle>
                   <Button variant="ghost" size="icon" onClick={() => setOpen(false)} className="text-black hover:bg-gray-100">
-                    <X className="h-6 w-6" />
+                    <X className="h-10 w-10" />
                     <span className="sr-only">Close Menu</span>
                   </Button>
                 </SheetHeader>
