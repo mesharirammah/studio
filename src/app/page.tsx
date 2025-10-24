@@ -1,8 +1,9 @@
 
 import { Button } from '@/components/ui/button';
 import { HeroSlideshow } from '@/components/hero-slideshow';
-import { Bot, BrainCircuit, Puzzle, ClipboardList, XCircle, CheckCircle2 } from 'lucide-react';
+import { Bot, BrainCircuit, Puzzle, ClipboardList, XCircle, CheckCircle2, BarChart, Boxes, Smile, Database } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function Home() {
   const heroImages = [
@@ -157,7 +158,67 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="about-us" className="py-20 px-[5%] bg-background">
+      <section id="why-us" className="py-20 px-[5%] bg-background">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">
+            لماذا تختار مسار فلو؟
+          </h2>
+          <p className="mt-4 text-muted-foreground max-w-2xl mx-auto">
+            لأننا نركز على النتائج الحقيقية، وليس فقط الأدوات.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
+          <div className="space-y-8">
+            <div className="flex items-start gap-4">
+              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                <BarChart className="w-6 h-6 text-primary" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold font-headline mb-2">توفير فوري في التكاليف</h4>
+                <p className="text-muted-foreground">منهجيتنا توفر عليك آلاف الدولارات التي قد تنفقها على توظيف فريق كامل أو شراء أدوات متعددة لن تستخدمها بالكامل.</p>
+              </div>
+            </div>
+            <div className="flex items-start gap-4">
+              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                <Boxes className="w-6 h-6 text-primary" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold font-headline mb-2">نمو قابل للتوسع</h4>
+                <p className="text-muted-foreground">نمكّن فريقك الصغير من تحقيق إنجازات كبيرة، ونبني لك أنظمة تنمو معك خطوة بخطوة دون الحاجة لزيادة عدد الموظفين.</p>
+              </div>
+            </div>
+            <div className="flex items-start gap-4">
+              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                <Smile className="w-6 h-6 text-primary" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold font-headline mb-2">تحسين رضا العملاء</h4>
+                <p className="text-muted-foreground">الأتمتة الذكية تقلل الأخطاء البشرية وتسرّع زمن الاستجابة، مما يضمن تجربة سلسة وإيجابية لعملائك في كل مرة.</p>
+              </div>
+            </div>
+            <div className="flex items-start gap-4">
+              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                <Database className="w-6 h-6 text-primary" />
+              </div>
+              <div>
+                <h4 className="text-xl font-bold font-headline mb-2">قرارات مبنية على البيانات</h4>
+                <p className="text-muted-foreground">الذكاء الاصطناعي يحلل بياناتك ويقدم لك رؤى دقيقة تساعدك على اتخاذ قرارات استراتيجية بثقة وسرعة.</p>
+              </div>
+            </div>
+          </div>
+          <div className="flex justify-center items-center">
+             <Image
+                src="https://i.ibb.co/dwDjMxRX/image.png"
+                alt="Methodology"
+                width={500}
+                height={500}
+                className="rounded-lg shadow-lg"
+              />
+          </div>
+        </div>
+      </section>
+
+      <section id="about-us" className="py-20 px-[5%] bg-secondary">
         <div className="text-center">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">من نحن</h2>
           <p className="mt-4 text-muted-foreground max-w-3xl mx-auto">
@@ -166,7 +227,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="contact" className="py-20 px-[5%] bg-secondary">
+      <section id="contact" className="py-20 px-[5%] bg-background">
         <div className="text-center">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">اتصل بنا</h2>
           <p className="mt-4 text-muted-foreground max-w-3xl mx-auto">
