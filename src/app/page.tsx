@@ -23,8 +23,8 @@ export default function Home() {
         <HeroSlideshow images={heroImages} />
         <div className="absolute inset-0 bg-black/60 z-10" />
         <div className="relative z-20 px-4">
-          <h1 className="text-4xl md:text-6xl font-bold font-headline">
-            نظام عملك الجديد. أكثر ذكاءً، وأقل تعقيداً.
+          <h1 className="text-4xl md:text-5xl font-bold font-headline">
+            نظام عملك الجديد أكثر ذكاءً وأقل تعقيداً
           </h1>
           <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto">
             مهمتنا في "مسار فلو" هي تحويل "المسارات" المعقدة إلى "انسيابية" حقيقية. نستخدم الأتمتة والذكاء الاصطناعي لربط أنظمتك الرقمية وبناء مسارات عمل ذكية
