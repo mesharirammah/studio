@@ -244,11 +244,11 @@ export default function Home() {
                 </div>
             </div>
 
-            <div className="flex flex-col md:flex-row-reverse items-center gap-8 md:gap-12">
+            <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
                 <div className="text-primary flex-shrink-0">
                     <Users size={48} />
                 </div>
-                <div className="text-center md:text-right">
+                <div>
                     <h3 className="text-2xl font-bold font-headline text-gray-800 mb-2">نعمل معك مباشرة</h3>
                     <p className="text-gray-600">
                         أعمل معك شخصياً لفهم تحدياتك الفريدة وأهدافك. لا توجد حلول جاهزة هنا، بل استراتيجيات مخصصة مصممة لتناسب احتياجات عملك بدقة.
