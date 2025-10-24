@@ -32,7 +32,7 @@ export default function Home() {
             مهمتنا في "مسار فلو" هي تحويل "المسارات" المعقدة إلى "انسيابية" حقيقية. نستخدم الأتمتة والذكاء الاصطناعي لربط أنظمتك الرقمية وبناء مسارات عمل ذكية
           </p>
           <Button asChild size="lg" className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90">
-            <a href="#contact">احجز استشارة استراتيجية مجانية</a>
+            <a href="#solutions">اكتشف الحلول الذكية</a>
           </Button>
         </div>
       </section>
