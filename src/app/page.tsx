@@ -1,7 +1,8 @@
 
 import { Button } from '@/components/ui/button';
 import { HeroSlideshow } from '@/components/hero-slideshow';
-import { BsRobot, BsBrain, BsPuzzle, BsClipboardData } from 'react-icons/bs';
+import { BsRobot, BsPuzzle, BsClipboardData } from 'react-icons/bs';
+import { FaBrain } from 'react-icons/fa';
 
 export default function Home() {
   const heroImages = [
@@ -53,7 +54,7 @@ export default function Home() {
           </div>
           <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
             <div className="w-16 h-16 rounded-full bg-primary mx-auto mb-6 flex items-center justify-center">
-              <BsBrain className="text-white text-3xl" />
+              <FaBrain className="text-white text-3xl" />
             </div>
             <h3 className="text-xl font-bold font-headline mb-3">الذكاء الاصطناعي التطبيقي</h3>
             <p className="text-muted-foreground">نضع قوة الذكاء الاصطناعي بين يديك لتحليل البيانات، اتخاذ قرارات أفضل، وتقديم تجارب مخصصة لعملائك.</p>
