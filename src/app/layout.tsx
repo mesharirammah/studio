@@ -27,7 +27,7 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased bg-background">
         <header className={cn(
-          "fixed top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out header-scrolled"
+          "fixed top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out bg-transparent"
         )}>
           <Link href="/">
             <Image
@@ -39,23 +39,23 @@ export default function RootLayout({
             />
           </Link>
           <nav className="hidden md:flex gap-[35px]">
-            <Link href="/" className="text-lg no-underline hover:text-primary transition-colors">
+            <Link href="/" className="text-lg text-white no-underline hover:text-primary transition-colors">
               الرئيسية
             </Link>
-            <Link href="/services" className="text-lg no-underline hover:text-primary transition-colors">
+            <Link href="/services" className="text-lg text-white no-underline hover:text-primary transition-colors">
               خدماتنا
             </Link>
-            <a href="/#about-us" className="text-lg no-underline hover:text-primary transition-colors">
+            <a href="/#about-us" className="text-lg text-white no-underline hover:text-primary transition-colors">
               من نحن
             </a>
-            <a href="/#contact" className="text-lg no-underline hover:text-primary transition-colors">
+            <a href="/#contact" className="text-lg text-white no-underline hover:text-primary transition-colors">
               اتصل بنا
             </a>
           </nav>
           <div className="md:hidden">
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="hover:bg-black/5">
+                <Button variant="ghost" size="icon" className="text-white hover:bg-white/10">
                   <Menu className="h-10 w-10" style={{ width: '36px', height: '36px' }} />
                   <span className="sr-only">Open Menu</span>
                 </Button>
@@ -78,16 +78,16 @@ export default function RootLayout({
                 </SheetHeader>
                 <div className="flex flex-col h-full">
                   <nav className="flex flex-col items-start p-6 gap-6">
-                    <Link href="/" onClick={() => setOpen(false)} className="text-xl no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
+                    <Link href="/" onClick={() => setOpen(false)} className="text-xl text-foreground no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
                       الرئيسية
                     </Link>
-                    <Link href="/services" onClick={() => setOpen(false)} className="text-xl no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
+                    <Link href="/services" onClick={() => setOpen(false)} className="text-xl text-foreground no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
                       خدماتنا
                     </Link>
-                    <a href="/#about-us" onClick={() => setOpen(false)} className="text-xl no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
+                    <a href="/#about-us" onClick={() => setOpen(false)} className="text-xl text-foreground no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
                       من نحن
                     </a>
-                    <a href="/#contact" onClick={() => setOpen(false)} className="text-xl no-underline hover:text-primary transition-colors w-full">
+                    <a href="/#contact" onClick={() => setOpen(false)} className="text-xl text-foreground no-underline hover:text-primary transition-colors w-full">
                       اتصل بنا
                     </a>
                   </nav>
