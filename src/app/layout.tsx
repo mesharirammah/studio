@@ -52,7 +52,7 @@ export default function RootLayout({
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
-                  <Menu className="h-6 w-6 text-white" />
+                  <Menu className="h-8 w-8 text-white" />
                   <span className="sr-only">Open Menu</span>
                 </Button>
               </SheetTrigger>
