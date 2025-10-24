@@ -2,6 +2,7 @@
 import { Button } from '@/components/ui/button';
 import { HeroSlideshow } from '@/components/hero-slideshow';
 import { Bot, BrainCircuit, Puzzle, ClipboardList } from 'lucide-react';
+import Link from 'next/link';
 
 export default function Home() {
   const heroImages = [
@@ -32,7 +33,7 @@ export default function Home() {
             مهمتنا في "مسار فلو" هي تحويل "المسارات" المعقدة إلى "انسيابية" حقيقية. نستخدم الأتمتة والذكاء الاصطناعي لربط أنظمتك الرقمية وبناء مسارات عمل ذكية
           </p>
           <Button asChild size="lg" className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90">
-            <a href="/services">اكتشف الحلول الذكية</a>
+            <Link href="/services">اكتشف الحلول الذكية</Link>
           </Button>
         </div>
       </section>
@@ -72,6 +73,11 @@ export default function Home() {
             <h3 className="text-xl font-bold font-headline mb-3">الاستشارات الاستراتيجية</h3>
             <p className="text-muted-foreground">نبدأ بفهم عمق أهدافك وتحدياتك لنقدم لك استراتيجية رقمية مخصصة تضمن تحقيق أفضل النتائج.</p>
           </div>
+        </div>
+        <div className="text-center mt-16">
+          <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 font-bold">
+            <Link href="/services">عرض جميع الخدمات والحلول</Link>
+          </Button>
         </div>
       </section>
 
