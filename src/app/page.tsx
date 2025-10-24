@@ -220,16 +220,19 @@ export default function Home() {
 
       <section id="about-us" className="py-20 px-[5%] bg-white">
         <div className="text-center">
-            <h2 className="text-3xl md:text-4xl font-bold font-headline text-gray-800">
-                شغفنا هو تبسيط تعقيدات عملك
+            <h2 className="text-3xl md:text-4xl font-bold font-headline text-gray-800 mb-12">
+                من نحن
             </h2>
-            <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
+            <h3 className="text-2xl md:text-3xl font-bold font-headline text-gray-700">
+                شغفنا هو تبسيط تعقيدات عملك
+            </h3>
+            <p className="mt-4 text-gray-600 max-w-3xl mx-auto">
                 تأسست 'مسار فلو' من شغف حقيقي بمساعدة الشركات على التحرر من العمليات الروتينية والتركيز على الابتكار. أنا هنا لأكون شريكك التقني الذي يفهم رؤيتك ويحولها إلى نظام عمل انسيابي وذكي.
             </p>
         </div>
 
         <div className="max-w-4xl mx-auto mt-16 space-y-12">
-            <div className="flex items-center gap-8 md:gap-12">
+            <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
                 <div className="text-primary flex-shrink-0">
                     <Cpu size={48} />
                 </div>
@@ -241,11 +244,11 @@ export default function Home() {
                 </div>
             </div>
 
-            <div className="flex items-center gap-8 md:gap-12 flex-row-reverse">
+            <div className="flex flex-col md:flex-row-reverse items-center gap-8 md:gap-12">
                 <div className="text-primary flex-shrink-0">
                     <Users size={48} />
                 </div>
-                <div className="text-right">
+                <div className="text-center md:text-right">
                     <h3 className="text-2xl font-bold font-headline text-gray-800 mb-2">نعمل معك مباشرة</h3>
                     <p className="text-gray-600">
                         أعمل معك شخصياً لفهم تحدياتك الفريدة وأهدافك. لا توجد حلول جاهزة هنا، بل استراتيجيات مخصصة مصممة لتناسب احتياجات عملك بدقة.
@@ -253,7 +256,7 @@ export default function Home() {
                 </div>
             </div>
 
-            <div className="flex items-center gap-8 md:gap-12">
+            <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
                 <div className="text-primary flex-shrink-0">
                     <Handshake size={48} />
                 </div>
@@ -286,3 +289,5 @@ export default function Home() {
     </main>
   );
 }
+
+    
