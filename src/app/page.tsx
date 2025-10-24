@@ -20,7 +20,7 @@ export default function Home() {
 
   return (
     <main className="text-foreground">
-      <section className="relative h-screen w-full flex items-center justify-center text-center text-white mt-[-89px]">
+      <section className="relative h-screen w-full flex items-center justify-center text-center text-white">
         <HeroSlideshow images={heroImages} />
         <div className="absolute inset-0 bg-black/60 z-10" />
         <div className="relative z-20 px-4">
