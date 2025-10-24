@@ -32,17 +32,17 @@ export default function RootLayout({
               priority
             />
           </Link>
-          <nav className="flex gap-[25px]">
-            <Link href="/" className="text-white no-underline hover:text-primary transition-colors">
+          <nav className="flex gap-[35px]">
+            <Link href="/" className="text-white text-lg no-underline hover:text-primary transition-colors">
               الرئيسية
             </Link>
-            <Link href="/services" className="text-white no-underline hover:text-primary transition-colors">
+            <Link href="/services" className="text-white text-lg no-underline hover:text-primary transition-colors">
               خدماتنا
             </Link>
-            <a href="/#about-us" className="text-white no-underline hover:text-primary transition-colors">
+            <a href="/#about-us" className="text-white text-lg no-underline hover:text-primary transition-colors">
               من نحن
             </a>
-            <a href="/#contact" className="text-white no-underline hover:text-primary transition-colors">
+            <a href="/#contact" className="text-white text-lg no-underline hover:text-primary transition-colors">
               اتصل بنا
             </a>
           </nav>
