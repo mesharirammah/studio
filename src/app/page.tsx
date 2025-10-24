@@ -1,9 +1,13 @@
 
+
 import { Button } from '@/components/ui/button';
 import { HeroSlideshow } from '@/components/hero-slideshow';
 import { Bot, BrainCircuit, Puzzle, ClipboardList, XCircle, CheckCircle2, BarChart, Boxes, Smile, Database, Cpu, Users, Handshake } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { Input } from '@/components/ui/input';
+import { Textarea } from '@/components/ui/textarea';
+import { BsEnvelopeFill, BsWhatsapp } from 'react-icons/bs';
 
 export default function Home() {
   const heroImages = [
@@ -168,7 +172,7 @@ export default function Home() {
           </p>
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
-          <div className="lg:order-last space-y-8">
+          <div className="space-y-8">
             <div className="flex items-start gap-4">
               <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
                 <BarChart className="w-6 h-6 text-primary" />
@@ -244,7 +248,7 @@ export default function Home() {
                 </div>
             </div>
 
-            <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+             <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
                 <div className="text-primary flex-shrink-0">
                     <Users size={48} />
                 </div>
@@ -275,15 +279,56 @@ export default function Home() {
         </div>
     </section>
 
-      <section id="contact" className="py-20 px-[5%] bg-secondary">
+     <section id="contact" className="py-20 px-[5%] bg-white">
         <div className="text-center">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">اتصل بنا</h2>
-          <p className="mt-4 text-muted-foreground max-w-3xl mx-auto">
-            هل لديك فكرة مشروع؟ تواصل معنا اليوم لبدء المحادثة.
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-gray-800">احجز استشارتك المجانية</h2>
+          <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
+            املأ النموذج أدناه وسنتواصل معك قريباً، أو استخدم معلومات الاتصال المباشر.
           </p>
-           <Button variant="outline" className="mt-8 border-primary text-primary hover:bg-primary/5">
-            تواصل معنا الآن
-          </Button>
+        </div>
+
+        <div className="mt-16 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+          
+          <form className="space-y-6">
+            <div>
+              <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1">الاسم</label>
+              <Input type="text" id="name" name="name" required className="w-full" />
+            </div>
+            <div>
+              <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-1">البريد الإلكتروني</label>
+              <Input type="email" id="email" name="email" required className="w-full" />
+            </div>
+            <div>
+              <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1">رقم الهاتف (اختياري)</label>
+              <Input type="tel" id="phone" name="phone" className="w-full" />
+            </div>
+            <div>
+              <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-1">رسالة موجزة (عن مشروعك أو سؤالك)</label>
+              <Textarea id="message" name="message" rows={4} required className="w-full"></Textarea>
+            </div>
+            <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90">
+              أرسل طلب الاستشارة
+            </Button>
+          </form>
+
+          
+          <div className="space-y-8">
+            <h3 className="text-2xl font-bold font-headline text-gray-800">أو تواصل مباشرة</h3>
+            <div className="space-y-4">
+              <a href="mailto:support@masarflow.com" className="flex items-center gap-4 text-lg text-gray-700 hover:text-primary transition-colors">
+                <BsEnvelopeFill style={{ fontSize: '1.5rem', color: '#2AA7FF' }} />
+                <span>support@masarflow.com</span>
+              </a>
+              <a href="https://wa.me/963XXXXXXXXX" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-lg text-gray-700 hover:text-primary transition-colors">
+                <BsWhatsapp style={{ fontSize: '1.5rem', color: '#2AA7FF' }} />
+                <span>+963 XXX XXX XXX</span>
+              </a>
+            </div>
+            <p className="text-sm text-gray-500 mt-6">
+              نفضل استخدام الفورم للاستشارات التفصيلية.
+            </p>
+          </div>
+
         </div>
       </section>
     </main>
