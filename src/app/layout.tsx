@@ -7,7 +7,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Toaster } from '@/components/ui/toaster';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger, SheetHeader } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle } from '@/components/ui/sheet';
 import { Menu, X } from 'lucide-react';
 import React from 'react';
 import { Separator } from '@/components/ui/separator';
@@ -57,21 +57,22 @@ export default function RootLayout({
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="bg-background/95 backdrop-blur-sm text-white border-primary/20 w-[80vw] p-0">
+                <SheetHeader className="p-6 flex-row justify-between items-center border-b border-primary/20">
+                   <Link href="/" onClick={() => setOpen(false)}>
+                      <Image
+                        src="https://i.ibb.co/4gRyhq0D/logo.png"
+                        alt="Masar Flow Logo"
+                        width={120}
+                        height={28}
+                      />
+                    </Link>
+                    <SheetTitle className="sr-only">Menu</SheetTitle>
+                  <Button variant="ghost" size="icon" onClick={() => setOpen(false)}>
+                    <X className="h-6 w-6" />
+                    <span className="sr-only">Close Menu</span>
+                  </Button>
+                </SheetHeader>
                 <div className="flex flex-col h-full">
-                  <div className="p-6 flex justify-between items-center border-b border-primary/20">
-                     <Link href="/" onClick={() => setOpen(false)}>
-                        <Image
-                          src="https://i.ibb.co/4gRyhq0D/logo.png"
-                          alt="Masar Flow Logo"
-                          width={120}
-                          height={28}
-                        />
-                      </Link>
-                    <Button variant="ghost" size="icon" onClick={() => setOpen(false)}>
-                      <X className="h-6 w-6" />
-                      <span className="sr-only">Close Menu</span>
-                    </Button>
-                  </div>
                   <nav className="flex flex-col items-start p-6 gap-6">
                     <Link href="/" onClick={() => setOpen(false)} className="text-xl no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
                       الرئيسية
