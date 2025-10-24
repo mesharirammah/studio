@@ -93,7 +93,7 @@ export default function Home() {
               <BrainCircuit className="w-8 h-8" />
             </div>
             <h3 className="text-xl font-bold font-headline mb-3">الذكاء الاصطناعي التطبيقي</h3>
-            <p className="text-muted-foreground">نضع قوة الذكاء الاصطناعي بين يديك لتحليل البيانات، اتخاذ قرارات أفضل، وتقديم تجارب مخصصة لعملائك.</p>
+            <p className="text-muted-foreground">نسخّر الذكاء الاصطناعي لعملك: من تحليل البيانات لاتخاذ قرارات أفضل، إلى صناعة محتوى مؤثر وحملات تسويقية ذكية، وصولاً لإنجاز المهام المعقدة بكفاءة.</p>
           </div>
           <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center transition-transform duration-300 ease-in-out hover:scale-105">
             <div className="w-16 h-16 rounded-full bg-primary/10 border-2 border-primary/20 text-primary mx-auto mb-6 flex items-center justify-center">
@@ -289,5 +289,3 @@ export default function Home() {
     </main>
   );
 }
-
-    
