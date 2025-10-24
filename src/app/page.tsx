@@ -8,6 +8,7 @@ import Image from 'next/image';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { BsEnvelopeFill, BsWhatsapp } from 'react-icons/bs';
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 
 export default function Home() {
   const heroImages = [
@@ -280,55 +281,57 @@ export default function Home() {
     </section>
 
      <section id="contact" className="py-20 px-[5%] bg-white">
-        <div className="text-center">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline text-gray-800">احجز استشارتك المجانية</h2>
-          <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-            املأ النموذج أدناه وسنتواصل معك قريباً، أو استخدم معلومات الاتصال المباشر.
-          </p>
-        </div>
-
-        <div className="mt-16 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
-          
-          <form className="space-y-6">
-            <div>
-              <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1">الاسم</label>
-              <Input type="text" id="name" name="name" required className="w-full" />
+        <div className="max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <div className="space-y-8 text-center lg:text-right">
+              <h2 className="text-3xl md:text-4xl font-bold font-headline text-gray-800">احجز استشارتك المجانية</h2>
+              <p className="text-gray-600 max-w-md mx-auto lg:mx-0">
+                جاهز لتبسيط عملياتك؟ املأ النموذج وسنتواصل معك قريباً لمناقشة كيف يمكننا مساعدتك.
+              </p>
+              <div className="space-y-4 inline-flex flex-col items-start">
+                 <a href="mailto:support@masarflow.com" className="flex items-center gap-4 text-lg text-gray-700 hover:text-primary transition-colors">
+                  <BsEnvelopeFill style={{ fontSize: '1.5rem', color: '#2AA7FF' }} />
+                  <span>support@masarflow.com</span>
+                </a>
+                <a href="https://wa.me/963XXXXXXXXX" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-lg text-gray-700 hover:text-primary transition-colors">
+                  <BsWhatsapp style={{ fontSize: '1.5rem', color: '#2AA7FF' }} />
+                  <span>+963 XXX XXX XXX</span>
+                </a>
+              </div>
             </div>
-            <div>
-              <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-1">البريد الإلكتروني</label>
-              <Input type="email" id="email" name="email" required className="w-full" />
-            </div>
-            <div>
-              <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1">رقم الهاتف (اختياري)</label>
-              <Input type="tel" id="phone" name="phone" className="w-full" />
-            </div>
-            <div>
-              <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-1">رسالة موجزة (عن مشروعك أو سؤالك)</label>
-              <Textarea id="message" name="message" rows={4} required className="w-full"></Textarea>
-            </div>
-            <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90">
-              أرسل طلب الاستشارة
-            </Button>
-          </form>
-
-          
-          <div className="space-y-8">
-            <h3 className="text-2xl font-bold font-headline text-gray-800">أو تواصل مباشرة</h3>
-            <div className="space-y-4">
-              <a href="mailto:support@masarflow.com" className="flex items-center gap-4 text-lg text-gray-700 hover:text-primary transition-colors">
-                <BsEnvelopeFill style={{ fontSize: '1.5rem', color: '#2AA7FF' }} />
-                <span>support@masarflow.com</span>
-              </a>
-              <a href="https://wa.me/963XXXXXXXXX" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-lg text-gray-700 hover:text-primary transition-colors">
-                <BsWhatsapp style={{ fontSize: '1.5rem', color: '#2AA7FF' }} />
-                <span>+963 XXX XXX XXX</span>
-              </a>
-            </div>
-            <p className="text-sm text-gray-500 mt-6">
-              نفضل استخدام الفورم للاستشارات التفصيلية.
-            </p>
+            
+            <Card className="bg-card shadow-lg w-full">
+              <CardHeader>
+                <CardTitle>أرسل تفاصيل مشروعك</CardTitle>
+                <CardDescription>
+                  املأ النموذج أدناه وسيقوم أحد خبرائنا بالتواصل معك.
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <form className="space-y-6">
+                  <div>
+                    <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1">الاسم</label>
+                    <Input type="text" id="name" name="name" required className="w-full" />
+                  </div>
+                  <div>
+                    <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-1">البريد الإلكتروني</label>
+                    <Input type="email" id="email" name="email" required className="w-full" />
+                  </div>
+                  <div>
+                    <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1">رقم الهاتف (اختياري)</label>
+                    <Input type="tel" id="phone" name="phone" className="w-full" />
+                  </div>
+                  <div>
+                    <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-1">رسالة موجزة (عن مشروعك أو سؤالك)</label>
+                    <Textarea id="message" name="message" rows={4} required className="w-full"></Textarea>
+                  </div>
+                  <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90">
+                    أرسل طلب الاستشارة
+                  </Button>
+                </form>
+              </CardContent>
+            </Card>
           </div>
-
         </div>
       </section>
     </main>
