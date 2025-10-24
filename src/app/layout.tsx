@@ -20,18 +20,6 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const [open, setOpen] = React.useState(false);
-  const [isScrolled, setIsScrolled] = React.useState(false);
-
-  React.useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
-
-    window.addEventListener('scroll', handleScroll);
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
-  }, []);
 
   return (
     <html lang="ar" dir="rtl">
@@ -39,8 +27,7 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased bg-background">
         <header className={cn(
-          "fixed top-0 left-0 w-full bg-transparent py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
-          isScrolled && "header-scrolled"
+          "fixed top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out header-scrolled"
         )}>
           <Link href="/">
             <Image
@@ -52,23 +39,23 @@ export default function RootLayout({
             />
           </Link>
           <nav className="hidden md:flex gap-[35px]">
-            <Link href="/" className="text-white text-lg no-underline hover:text-primary transition-colors">
+            <Link href="/" className="text-lg no-underline hover:text-primary transition-colors">
               الرئيسية
             </Link>
-            <Link href="/services" className="text-white text-lg no-underline hover:text-primary transition-colors">
+            <Link href="/services" className="text-lg no-underline hover:text-primary transition-colors">
               خدماتنا
             </Link>
-            <a href="/#about-us" className="text-white text-lg no-underline hover:text-primary transition-colors">
+            <a href="/#about-us" className="text-lg no-underline hover:text-primary transition-colors">
               من نحن
             </a>
-            <a href="/#contact" className="text-white text-lg no-underline hover:text-primary transition-colors">
+            <a href="/#contact" className="text-lg no-underline hover:text-primary transition-colors">
               اتصل بنا
             </a>
           </nav>
           <div className="md:hidden">
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="text-white hover:bg-white/10 hover:text-white">
+                <Button variant="ghost" size="icon" className="hover:bg-black/5">
                   <Menu className="h-10 w-10" style={{ width: '36px', height: '36px' }} />
                   <span className="sr-only">Open Menu</span>
                 </Button>
