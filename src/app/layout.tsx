@@ -7,9 +7,10 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Toaster } from '@/components/ui/toaster';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu } from 'lucide-react';
+import { Sheet, SheetContent, SheetTrigger, SheetHeader } from '@/components/ui/sheet';
+import { Menu, X } from 'lucide-react';
 import React from 'react';
+import { Separator } from '@/components/ui/separator';
 
 
 export default function RootLayout({
@@ -55,21 +56,37 @@ export default function RootLayout({
                   <span className="sr-only">Open Menu</span>
                 </Button>
               </SheetTrigger>
-              <SheetContent side="right" className="bg-background/90 backdrop-blur-sm text-white border-primary/20">
-                <nav className="flex flex-col items-center justify-center h-full gap-8">
-                  <Link href="/" onClick={() => setOpen(false)} className="text-2xl no-underline hover:text-primary transition-colors">
-                    الرئيسية
-                  </Link>
-                  <Link href="/services" onClick={() => setOpen(false)} className="text-2xl no-underline hover:text-primary transition-colors">
-                    خدماتنا
-                  </Link>
-                  <a href="/#about-us" onClick={() => setOpen(false)} className="text-2xl no-underline hover:text-primary transition-colors">
-                    من نحن
-                  </a>
-                  <a href="/#contact" onClick={() => setOpen(false)} className="text-2xl no-underline hover:text-primary transition-colors">
-                    اتصل بنا
-                  </a>
-                </nav>
+              <SheetContent side="right" className="bg-background/95 backdrop-blur-sm text-white border-primary/20 w-[80vw] p-0">
+                <div className="flex flex-col h-full">
+                  <div className="p-6 flex justify-between items-center border-b border-primary/20">
+                     <Link href="/" onClick={() => setOpen(false)}>
+                        <Image
+                          src="https://i.ibb.co/4gRyhq0D/logo.png"
+                          alt="Masar Flow Logo"
+                          width={120}
+                          height={28}
+                        />
+                      </Link>
+                    <Button variant="ghost" size="icon" onClick={() => setOpen(false)}>
+                      <X className="h-6 w-6" />
+                      <span className="sr-only">Close Menu</span>
+                    </Button>
+                  </div>
+                  <nav className="flex flex-col items-start p-6 gap-6">
+                    <Link href="/" onClick={() => setOpen(false)} className="text-xl no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
+                      الرئيسية
+                    </Link>
+                    <Link href="/services" onClick={() => setOpen(false)} className="text-xl no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
+                      خدماتنا
+                    </Link>
+                    <a href="/#about-us" onClick={() => setOpen(false)} className="text-xl no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
+                      من نحن
+                    </a>
+                    <a href="/#contact" onClick={() => setOpen(false)} className="text-xl no-underline hover:text-primary transition-colors w-full">
+                      اتصل بنا
+                    </a>
+                  </nav>
+                </div>
               </SheetContent>
             </Sheet>
           </div>
