@@ -249,7 +249,7 @@ export default function Home() {
                 </div>
             </div>
 
-             <div className="flex flex-col md:flex-row-reverse items-center gap-8 md:gap-12">
+             <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
                 <div className="text-primary flex-shrink-0">
                     <Users size={48} />
                 </div>
@@ -287,23 +287,8 @@ export default function Home() {
           املأ النموذج أدناه وسنتواصل معك قريباً، أو استخدم معلومات الاتصال المباشر.
         </p>
       </div>
-      <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center mt-16">
-        <div className="space-y-6 text-center md:text-right">
-            <h3 className="text-2xl font-bold font-headline">أو تواصل مباشرة</h3>
-            <div className="flex flex-col items-center md:items-start gap-4">
-              <a href="mailto:support@masarflow.com" className="flex items-center gap-4 text-lg hover:text-primary transition-colors">
-                <BsEnvelopeFill className="text-primary" size="1.5em" />
-                <span>support@masarflow.com</span>
-              </a>
-              <a href="https://wa.me/963XXXXXXXXX" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-lg hover:text-primary transition-colors">
-                <BsWhatsapp className="text-primary" size="1.5em" />
-                <span>+963 XXX XXX XXX</span>
-              </a>
-            </div>
-            <p className="text-sm text-muted-foreground mt-4">نفضل استخدام الفورم للاستشارات التفصيلية.</p>
-        </div>
-
-        <div>
+      <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div className="space-y-6 text-center md:text-right md:order-last">
             <Card className="bg-card shadow-lg w-full p-4 sm:p-6">
                 <CardHeader className="p-2 sm:p-4 text-center">
                   <CardTitle className="text-2xl font-bold">أرسل تفاصيل مشروعك</CardTitle>
@@ -332,6 +317,20 @@ export default function Home() {
                   </form>
                 </CardContent>
               </Card>
+        </div>
+        <div className="space-y-6 text-center md:text-left">
+            <h3 className="text-2xl font-bold font-headline">أو تواصل مباشرة</h3>
+            <div className="flex flex-col items-center md:items-start gap-4">
+              <a href="mailto:support@masarflow.com" className="flex items-center gap-4 text-lg hover:text-primary transition-colors">
+                <BsEnvelopeFill className="text-primary" size="1.5em" />
+                <span>support@masarflow.com</span>
+              </a>
+              <a href="https://wa.me/963XXXXXXXXX" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-lg hover:text-primary transition-colors">
+                <BsWhatsapp className="text-primary" size="1.5em" />
+                <span>+963 XXX XXX XXX</span>
+              </a>
+            </div>
+            <p className="text-sm text-muted-foreground mt-4">نفضل استخدام الفورم للاستشارات التفصيلية.</p>
         </div>
       </div>
     </section>
