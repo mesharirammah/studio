@@ -64,10 +64,10 @@ export default function RootLayout({
                 <SheetHeader className="p-6 flex-row justify-between items-center border-b border-primary/20">
                    <Link href="/" onClick={() => setOpen(false)}>
                       <Image
-                        src="https://i.ibb.co/S4PyBSQH/Blue-and-Orange-Circle-Icon-Business-Logo.png"
+                        src="https://i.ibb.co/DPsrjcrN/Blue-and-Orange-Circle-Icon-Business-Logo.jpg"
                         alt="Masar Flow Logo"
-                        width={50}
-                        height={50}
+                        width={60}
+                        height={60}
                       />
                     </Link>
                     <SheetTitle className="sr-only">Menu</SheetTitle>
