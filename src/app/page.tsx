@@ -125,14 +125,14 @@ export default function Home() {
         <div className="max-w-6xl mx-auto border border-border rounded-lg overflow-hidden shadow-lg">
           <div className="grid grid-cols-2 bg-card">
             <div className="p-4 border-l border-border">
-              <h3 className="text-xl font-bold text-primary flex items-center justify-center gap-2">
-                <CheckCircle2 className="text-blue-500" />
+              <h3 className="text-xl font-bold text-green-600 flex items-center justify-center gap-2">
+                <CheckCircle2 className="text-green-600" />
                 الحل (مع مسار فلو)
               </h3>
             </div>
             <div className="p-4">
-              <h3 className="text-xl font-bold text-destructive flex items-center justify-center gap-2">
-                <XCircle className="text-red-500" />
+              <h3 className="text-xl font-bold text-red-600 flex items-center justify-center gap-2">
+                <XCircle className="text-red-600" />
                 المشكلة (بدوننا)
               </h3>
             </div>
