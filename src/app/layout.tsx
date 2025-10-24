@@ -51,8 +51,8 @@ export default function RootLayout({
           <div className="md:hidden">
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon">
-                  <Menu className="h-10 w-10 text-white" style={{ width: '36px', height: '36px' }} />
+                <Button variant="ghost" size="icon" className="text-white hover:bg-white/10 hover:text-white">
+                  <Menu className="h-10 w-10" style={{ width: '36px', height: '36px' }} />
                   <span className="sr-only">Open Menu</span>
                 </Button>
               </SheetTrigger>
@@ -67,7 +67,7 @@ export default function RootLayout({
                       />
                     </Link>
                     <SheetTitle className="sr-only">Menu</SheetTitle>
-                  <Button variant="ghost" size="icon" onClick={() => setOpen(false)}>
+                  <Button variant="ghost" size="icon" onClick={() => setOpen(false)} className="hover:bg-white/10 hover:text-white">
                     <X className="h-6 w-6" />
                     <span className="sr-only">Close Menu</span>
                   </Button>
@@ -98,4 +98,3 @@ export default function RootLayout({
     </html>
   );
 }
-
