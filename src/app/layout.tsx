@@ -66,8 +66,8 @@ export default function RootLayout({
                       <Image
                         src="https://i.ibb.co/DPsrjcrN/Blue-and-Orange-Circle-Icon-Business-Logo.jpg"
                         alt="Masar Flow Logo"
-                        width={60}
-                        height={60}
+                        width={100}
+                        height={100}
                       />
                     </Link>
                     <SheetTitle className="sr-only">Menu</SheetTitle>
