@@ -60,34 +60,34 @@ export default function RootLayout({
                   <span className="sr-only">Open Menu</span>
                 </Button>
               </SheetTrigger>
-              <SheetContent side="right" className="bg-background/95 backdrop-blur-sm text-white border-primary/20 w-[80vw] p-0">
+              <SheetContent side="right" className="bg-white text-black border-primary/20 w-[80vw] p-0">
                 <SheetHeader className="p-6 flex-row justify-between items-center border-b border-primary/20">
                    <Link href="/" onClick={() => setOpen(false)}>
                       <Image
-                        src="https://i.ibb.co/4gRyhq0D/logo.png"
+                        src="https://i.ibb.co/S4PyBSQH/Blue-and-Orange-Circle-Icon-Business-Logo.png"
                         alt="Masar Flow Logo"
-                        width={120}
-                        height={28}
+                        width={35}
+                        height={35}
                       />
                     </Link>
                     <SheetTitle className="sr-only">Menu</SheetTitle>
-                  <Button variant="ghost" size="icon" onClick={() => setOpen(false)} className="hover:bg-white/10 hover:text-white">
+                  <Button variant="ghost" size="icon" onClick={() => setOpen(false)} className="text-black hover:bg-gray-100">
                     <X className="h-6 w-6" />
                     <span className="sr-only">Close Menu</span>
                   </Button>
                 </SheetHeader>
                 <div className="flex flex-col h-full">
                   <nav className="flex flex-col items-start p-6 gap-6">
-                    <Link href="/" onClick={() => setOpen(false)} className="text-xl text-foreground no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
+                    <Link href="/" onClick={() => setOpen(false)} className="text-xl text-black no-underline hover:text-primary transition-colors w-full pb-4 border-b border-gray-200">
                       الرئيسية
                     </Link>
-                    <Link href="/services" onClick={() => setOpen(false)} className="text-xl text-foreground no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
+                    <Link href="/services" onClick={() => setOpen(false)} className="text-xl text-black no-underline hover:text-primary transition-colors w-full pb-4 border-b border-gray-200">
                       خدماتنا
                     </Link>
-                    <a href="/#about-us" onClick={() => setOpen(false)} className="text-xl text-foreground no-underline hover:text-primary transition-colors w-full pb-4 border-b border-white/10">
+                    <a href="/#about-us" onClick={() => setOpen(false)} className="text-xl text-black no-underline hover:text-primary transition-colors w-full pb-4 border-b border-gray-200">
                       من نحن
                     </a>
-                    <a href="/#contact" onClick={() => setOpen(false)} className="text-xl text-foreground no-underline hover:text-primary transition-colors w-full">
+                    <a href="/#contact" onClick={() => setOpen(false)} className="text-xl text-black no-underline hover:text-primary transition-colors w-full">
                       اتصل بنا
                     </a>
                   </nav>
