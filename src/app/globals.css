@@ -87,6 +87,18 @@
 
 @layer components {
   .header-scrolled {
-    @apply bg-[#262626] shadow-md;
+    @apply bg-white shadow-md;
+  }
+  .header-scrolled nav a {
+    @apply text-[#1A202C];
+  }
+  .header-scrolled nav a:hover {
+    @apply text-primary;
+  }
+  .header-scrolled button {
+    @apply text-[#1A202C];
+  }
+  .header-scrolled button:hover {
+    @apply bg-black/5;
   }
 }

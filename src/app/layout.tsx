@@ -39,7 +39,7 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased bg-background">
         <header className={cn(
-          "fixed top-0 left-0 w-full bg-transparent py-4 px-[5%] z-50 flex justify-between items-center transition-colors duration-300 ease-in-out",
+          "fixed top-0 left-0 w-full bg-transparent py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
           isScrolled && "header-scrolled"
         )}>
           <Link href="/">
