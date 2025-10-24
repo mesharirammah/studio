@@ -287,38 +287,8 @@ export default function Home() {
           املأ النموذج أدناه وسنتواصل معك قريباً، أو استخدم معلومات الاتصال المباشر.
         </p>
       </div>
-      <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-        <div className="space-y-6 text-center md:text-right md:order-last">
-            <Card className="bg-card shadow-lg w-full p-4 sm:p-6">
-                <CardHeader className="p-2 sm:p-4 text-center">
-                  <CardTitle className="text-2xl font-bold">أرسل تفاصيل مشروعك</CardTitle>
-                </CardHeader>
-                <CardContent className="p-2 sm:p-4">
-                  <form className="space-y-6">
-                    <div>
-                      <label htmlFor="name-contact" className="block text-sm font-medium text-right mb-1">الاسم</label>
-                      <Input type="text" id="name-contact" name="name" required className="w-full" />
-                    </div>
-                    <div>
-                      <label htmlFor="email-contact" className="block text-sm font-medium text-right mb-1">البريد الإلكتروني</label>
-                      <Input type="email" id="email-contact" name="email" required className="w-full" />
-                    </div>
-                    <div>
-                      <label htmlFor="phone-contact" className="block text-sm font-medium text-right mb-1">رقم الهاتف (اختياري)</label>
-                      <Input type="tel" id="phone-contact" name="phone" className="w-full" />
-                    </div>
-                    <div>
-                      <label htmlFor="message-contact" className="block text-sm font-medium text-right mb-1">رسالة موجزة</label>
-                      <Textarea id="message-contact" name="message" rows={4} required className="w-full"></Textarea>
-                    </div>
-                    <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-bold">
-                      أرسل طلب الاستشارة
-                    </Button>
-                  </form>
-                </CardContent>
-              </Card>
-        </div>
-        <div className="space-y-6 text-center md:text-left">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+        <div className="space-y-6 text-center md:text-right">
             <h3 className="text-2xl font-bold font-headline">أو تواصل مباشرة</h3>
             <div className="flex flex-col items-center md:items-start gap-4">
               <a href="mailto:support@masarflow.com" className="flex items-center gap-4 text-lg hover:text-primary transition-colors">
@@ -331,6 +301,36 @@ export default function Home() {
               </a>
             </div>
             <p className="text-sm text-muted-foreground mt-4">نفضل استخدام الفورم للاستشارات التفصيلية.</p>
+        </div>
+        <div className="w-full">
+          <Card className="bg-card shadow-lg w-full">
+            <CardHeader className="text-center">
+              <CardTitle className="text-2xl font-bold">أرسل تفاصيل مشروعك</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <form className="space-y-6">
+                <div>
+                  <label htmlFor="name-contact" className="block text-sm font-medium text-right mb-1">الاسم</label>
+                  <Input type="text" id="name-contact" name="name" required className="w-full" />
+                </div>
+                <div>
+                  <label htmlFor="email-contact" className="block text-sm font-medium text-right mb-1">البريد الإلكتروني</label>
+                  <Input type="email" id="email-contact" name="email" required className="w-full" />
+                </div>
+                <div>
+                  <label htmlFor="phone-contact" className="block text-sm font-medium text-right mb-1">رقم الهاتف (اختياري)</label>
+                  <Input type="tel" id="phone-contact" name="phone" className="w-full" />
+                </div>
+                <div>
+                  <label htmlFor="message-contact" className="block text-sm font-medium text-right mb-1">رسالة موجزة</label>
+                  <Textarea id="message-contact" name="message" rows={4} required className="w-full"></Textarea>
+                </div>
+                <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-bold">
+                  أرسل طلب الاستشارة
+                </Button>
+              </form>
+            </CardContent>
+          </Card>
         </div>
       </div>
     </section>
