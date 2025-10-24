@@ -36,6 +36,36 @@ export default function Home() {
         </div>
       </section>
 
+      <section id="solutions" className="py-20 px-[5%] bg-background">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold font-headline text-foreground">
+            حلولنا المتكاملة لنمو أعمالك
+          </h2>
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
+            <div className="w-16 h-16 rounded-full bg-primary mx-auto mb-6"></div>
+            <h3 className="text-xl font-bold font-headline mb-3">الأتمتة الذكية</h3>
+            <p className="text-muted-foreground">نحول عملياتك اليدوية المتكررة إلى عمليات مؤتمتة بالكامل، مما يحرر وقت فريقك للتركيز على المهام الاستراتيجية.</p>
+          </div>
+          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
+            <div className="w-16 h-16 rounded-full bg-primary mx-auto mb-6"></div>
+            <h3 className="text-xl font-bold font-headline mb-3">الذكاء الاصطناعي التطبيقي</h3>
+            <p className="text-muted-foreground">نضع قوة الذكاء الاصطناعي بين يديك لتحليل البيانات، اتخاذ قرارات أفضل، وتقديم تجارب مخصصة لعملائك.</p>
+          </div>
+          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
+            <div className="w-16 h-16 rounded-full bg-primary mx-auto mb-6"></div>
+            <h3 className="text-xl font-bold font-headline mb-3">تصميم الأنظمة والتكامل</h3>
+            <p className="text-muted-foreground">نصمم لك المركز الرئيسي لعملياتك الرقمية، ونربط جميع أنظمتك وتطبيقاتك في منصة واحدة متكاملة وسهلة الاستخدام.</p>
+          </div>
+          <div className="bg-card text-card-foreground p-8 rounded-lg shadow-md text-center">
+            <div className="w-16 h-16 rounded-full bg-primary mx-auto mb-6"></div>
+            <h3 className="text-xl font-bold font-headline mb-3">الاستشارات الاستراتيجية</h3>
+            <p className="text-muted-foreground">نبدأ بفهم عمق أهدافك وتحدياتك لنقدم لك استراتيجية رقمية مخصصة تضمن تحقيق أفضل النتائج.</p>
+          </div>
+        </div>
+      </section>
+
       <section id="about-us" className="py-20 px-[5%] bg-secondary">
         <div className="text-center">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">من نحن</h2>
