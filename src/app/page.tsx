@@ -338,28 +338,30 @@ export default function Home() {
       </main>
 
       <footer className="bg-[#1A202C] text-gray-400 py-12 px-[5%]">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-right">
+          
           {/* Right Column */}
-          <div className="space-y-4 text-right">
+          <div className="space-y-4">
             <Image
               src="https://i.ibb.co/4gRyhq0D/logo.png"
               alt="Masar Flow Logo"
               width={150}
               height={35}
+              className="ml-auto"
             />
             <p className="text-sm">
               مسار فلو: نحول المسارات المعقدة إلى انسيابية حقيقية.
             </p>
-            <div className="flex justify-end space-x-4 space-x-reverse">
-              <a href="#" className="hover:text-white"><Facebook size={20} /></a>
-              <a href="#" className="hover:text-white"><Instagram size={20} /></a>
-              <a href="#" className="hover:text-white"><Twitter size={20} /></a>
-              <a href="#" className="hover:text-white"><Youtube size={20} /></a>
+            <div className="flex justify-end space-x-4 space-x-reverse mt-4">
+              <a href="#" className="hover:text-white"><Facebook size={24} /></a>
+              <a href="#" className="hover:text-white"><Instagram size={24} /></a>
+              <a href="#" className="hover:text-white"><Twitter size={24} /></a>
+              <a href="#" className="hover:text-white"><Youtube size={24} /></a>
             </div>
           </div>
 
           {/* Middle Column */}
-          <div className="space-y-4 text-right">
+          <div className="space-y-4">
             <h4 className="font-bold text-white text-lg">روابط سريعة</h4>
             <ul className="space-y-2">
               <li><Link href="/" className="hover:text-white">الرئيسية</Link></li>
@@ -370,7 +372,7 @@ export default function Home() {
           </div>
 
           {/* Left Column */}
-          <div className="space-y-4 text-right">
+          <div className="space-y-4">
             <h4 className="font-bold text-white text-lg">تواصل معنا</h4>
             <ul className="space-y-3">
               <li className="flex items-center justify-end">
@@ -383,6 +385,7 @@ export default function Home() {
               </li>
             </ul>
           </div>
+
         </div>
 
         <div className="mt-8 pt-8 border-t border-gray-700 text-center text-sm">
