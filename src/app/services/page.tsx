@@ -2,6 +2,7 @@
 import { Button } from "@/components/ui/button";
 import { Bot, BrainCircuit, Puzzle, ClipboardList } from 'lucide-react';
 import Link from "next/link";
+import Image from "next/image";
 
 const services = [
   {
@@ -13,6 +14,8 @@ const services = [
       "تصميم وتطبيق سير عمل ذكي (Workflows).",
     ],
     icon: <Bot className="w-12 h-12 text-primary" />,
+    image: "https://images.unsplash.com/photo-1555255707-c07969ad7200?q=80&w=1932&auto=format&fit=crop",
+    imageAlt: "Automation process flowchart",
   },
   {
     title: "الذكاء الاصطناعي التطبيقي: أدوات ذكية لنتائج استثنائية",
@@ -24,6 +27,8 @@ const services = [
       "المساعدة في إنجاز المهام المعقدة.",
     ],
     icon: <BrainCircuit className="w-12 h-12 text-primary" />,
+    image: "https://images.unsplash.com/photo-1620712943543-28278d6d5310?q=80&w=1974&auto=format&fit=crop",
+    imageAlt: "Artificial intelligence brain",
   },
   {
     title: "تصميم الأنظمة والتكامل: اربط كل شيء في مكان واحد",
@@ -34,6 +39,8 @@ const services = [
       "بناء لوحات تحكم تفاعلية (Dashboards).",
     ],
     icon: <Puzzle className="w-12 h-12 text-primary" />,
+    image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=2070&auto=format&fit=crop",
+    imageAlt: "Team working on integrated systems",
   },
   {
     title: "الاستشارات الاستراتيجية: نبدأ بالفهم، ننتهي بالنتائج",
@@ -45,12 +52,16 @@ const services = [
       "حساب العائد المتوقع على الاستثمار (ROI).",
     ],
     icon: <ClipboardList className="w-12 h-12 text-primary" />,
+    image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=2070&auto=format&fit=crop",
+    imageAlt: "Strategic planning session",
   },
 ];
 
 export default function ServicesPage() {
+  const automationService = services[0];
+
   return (
-    <div className="bg-background text-foreground">
+    <div className="bg-background text-foreground" dir="rtl">
       {/* Hero Section */}
       <section className="py-20 px-[5%] text-center bg-card">
         <div className="max-w-4xl mx-auto">
@@ -64,29 +75,33 @@ export default function ServicesPage() {
       </section>
 
       {/* Service Detail Sections */}
-      <section className="py-20 px-[5%]">
-        <div className="max-w-5xl mx-auto space-y-16">
-          {services.map((service, index) => (
-            <div key={index} className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
-              <div className="md:col-span-1 flex justify-center md:justify-start">
-                <div className="w-24 h-24 rounded-full bg-primary/10 border-2 border-primary/20 flex items-center justify-center">
-                  {service.icon}
-                </div>
-              </div>
-              <div className="md:col-span-2">
-                <h2 className="text-3xl font-bold font-headline mb-4">{service.title}</h2>
-                <p className="text-muted-foreground mb-6">{service.description}</p>
-                <h3 className="text-xl font-bold mb-4">أهم الحلول:</h3>
-                <ul className="space-y-3 list-disc list-inside pr-4">
-                  {service.solutions.map((solution, i) => (
-                    <li key={i} className="text-muted-foreground">{solution}</li>
-                  ))}
-                </ul>
-              </div>
+      <section className="py-16 px-[5%]">
+        <div className="max-w-6xl mx-auto">
+          {/* Service Block 1: Automation */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div className="text-right">
+              <h2 className="text-3xl font-bold font-headline mb-4">{automationService.title}</h2>
+              <p className="text-muted-foreground mb-6 text-lg">{automationService.description}</p>
+              <h3 className="text-xl font-bold mb-4">أهم الحلول:</h3>
+              <ul className="space-y-3 list-disc list-inside pr-4">
+                {automationService.solutions.map((solution, i) => (
+                  <li key={i} className="text-muted-foreground">{solution}</li>
+                ))}
+              </ul>
             </div>
-          ))}
+            <div className="flex justify-center">
+              <Image
+                src={automationService.image}
+                alt={automationService.imageAlt}
+                width={500}
+                height={400}
+                className="rounded-lg shadow-xl object-cover"
+              />
+            </div>
+          </div>
         </div>
       </section>
+
 
       {/* Final Call to Action */}
       <section className="py-20 px-[5%] bg-secondary text-center">
