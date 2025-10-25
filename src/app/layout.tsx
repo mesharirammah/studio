@@ -38,17 +38,11 @@ export default function RootLayout({
     if (!isClient) return;
 
     const handleScroll = () => {
-      if (isHomePage) {
-        setHeaderVisible(true);
-        return;
-      }
       const currentScrollY = window.scrollY;
-      if (currentScrollY > lastScrollY && currentScrollY > 100) {
-        // Scrolling down, hide header
-        setHeaderVisible(false);
-      } else {
-        // Scrolling up, show header
+      if (isHomePage || currentScrollY < lastScrollY || currentScrollY <= 100) {
         setHeaderVisible(true);
+      } else {
+        setHeaderVisible(false);
       }
       setLastScrollY(currentScrollY);
     };
@@ -60,21 +54,28 @@ export default function RootLayout({
     };
   }, [lastScrollY, isHomePage, isClient]);
 
+
+  const headerClasses = cn(
+    "top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
+    {
+      'absolute bg-transparent': isHomePage,
+      'fixed bg-white': !isHomePage,
+      'transition-transform duration-300': !isHomePage,
+      '-translate-y-full': !isHomePage && !headerVisible,
+      'translate-y-0': !isHomePage && headerVisible,
+    }
+  );
+
   return (
     <html lang="ar" dir="rtl">
       <head>
       </head>
       <body className="font-body antialiased bg-background">
-        <header className={cn(
-          "top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
-          isHomePage ? 'absolute bg-transparent' : 'fixed bg-white',
-          !isHomePage && 'transition-transform duration-300',
-          !isHomePage && !headerVisible && '-translate-y-full',
-          !isHomePage && headerVisible && 'translate-y-0'
-        )}>
+      {isClient && (
+        <header className={headerClasses}>
           <Link href="/">
             <Image
-              src={isHomePage ? "https://i.ibb.co/4gRyhq0D/logo.png" : "https://i.ibb.co/S4PyBSQH/Blue-and-Orange-Circle-Icon-Business-Logo.png"}
+              src={isHomePage ? "https://i.ibb.co/4gRyhq0D/logo.png" : "https://i.ibb.co/DPsrjcrN/Blue-and-Orange-Circle-Icon-Business-Logo.jpg"}
               alt="Masar Flow Logo"
               width={isHomePage ? 150 : 100}
               height={isHomePage ? 35 : 100}
@@ -107,7 +108,7 @@ export default function RootLayout({
                 <SheetHeader className="p-6 flex-row justify-between items-center border-b border-primary/20">
                    <Link href="/" onClick={() => setOpen(false)}>
                       <Image
-                        src="https://i.ibb.co/S4PyBSQH/Blue-and-Orange-Circle-Icon-Business-Logo.png"
+                        src="https://i.ibb.co/DPsrjcrN/Blue-and-Orange-Circle-Icon-Business-Logo.jpg"
                         alt="Masar Flow Logo"
                         width={100}
                         height={100}
@@ -139,64 +140,66 @@ export default function RootLayout({
             </Sheet>
           </div>
         </header>
+         )}
         <main className={cn(pathname !== '/' && 'pt-28')}>
           {children}
         </main>
-        <footer className="bg-[#1A202C] text-gray-400 py-12 px-[5%]">
-          <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-right">
-            
-            <div className="space-y-4">
-              <Image
-                src="https://i.ibb.co/4gRyhq0D/logo.png"
-                alt="Masar Flow Logo"
-                width={150}
-                height={35}
-                className="ml-auto"
-              />
-              <p className="text-sm">
-                مسار فلو: نحول المسارات المعقدة إلى انسيابية حقيقية.
-              </p>
-              <div className="flex justify-end space-x-4 space-x-reverse mt-4">
-                <a href="#" className="hover:text-white"><Facebook size={24} /></a>
-                <a href="#" className="hover:text-white"><Instagram size={24} /></a>
-                <a href="#" className="hover:text-white"><Twitter size={24} /></a>
-                <a href="#" className="hover:text-white"><Youtube size={24} /></a>
-              </div>
+        <footer style={{ backgroundColor: '#1A202C', color: '#A0AEC0' }} className="py-12 px-[5%]">
+            <div className="max-w-7xl mx-auto grid gap-10" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))' }}>
+                
+                <div className="space-y-4 text-right">
+                    <Image
+                        src="https://i.ibb.co/4gRyhq0D/logo.png"
+                        alt="Masar Flow Logo"
+                        width={150}
+                        height={35}
+                        className="ml-auto"
+                        style={{ height: '35px' }}
+                    />
+                    <p className="text-sm">
+                        مسار فلو: نحول المسارات المعقدة إلى انسيابية حقيقية.
+                    </p>
+                    <div className="flex justify-end gap-4 mt-5">
+                        <a href="#" style={{ color: '#A0AEC0' }} className="hover:text-white"><Youtube size={24} /></a>
+                        <a href="#" style={{ color: '#A0AEC0' }} className="hover:text-white"><Twitter size={24} /></a>
+                        <a href="#" style={{ color: '#A0AEC0' }} className="hover:text-white"><Instagram size={24} /></a>
+                        <a href="#" style={{ color: '#A0AEC0' }} className="hover:text-white"><Facebook size={24} /></a>
+                    </div>
+                </div>
+
+                <div className="space-y-4 text-right">
+                    <h4 className="font-bold text-white text-lg">روابط سريعة</h4>
+                    <ul className="space-y-2">
+                        <li><Link href="/" className="hover:text-white" style={{ textDecoration: 'none' }}>الرئيسية</Link></li>
+                        <li><Link href="/services" className="hover:text-white" style={{ textDecoration: 'none' }}>خدماتنا</Link></li>
+                        <li><a href="/#about-us" className="hover:text-white" style={{ textDecoration: 'none' }}>من نحن</a></li>
+                        <li><a href="/#contact" className="hover:text-white" style={{ textDecoration: 'none' }}>اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <div className="space-y-4 text-right">
+                    <h4 className="font-bold text-white text-lg">تواصل معنا</h4>
+                    <ul className="space-y-3">
+                        <li className="flex items-center justify-end">
+                            <span className="ml-3">support@masarflow.com</span>
+                            <BsEnvelopeFill />
+                        </li>
+                        <li className="flex items-center justify-end">
+                            <span className="ml-3">+963 XXX XXX XXX</span>
+                            <BsWhatsapp />
+                        </li>
+                    </ul>
+                </div>
+
             </div>
 
-            <div className="space-y-4">
-              <h4 className="font-bold text-white text-lg">روابط سريعة</h4>
-              <ul className="space-y-2">
-                <li><Link href="/" className="hover:text-white">الرئيسية</Link></li>
-                <li><Link href="/services" className="hover:text-white">خدماتنا</Link></li>
-                <li><a href="/#about-us" className="hover:text-white">من نحن</a></li>
-                <li><a href="/#contact" className="hover:text-white">اتصل بنا</a></li>
-              </ul>
-            </div>
+            <hr style={{ borderColor: '#4A5568', margin: '30px 0 20px' }} />
 
-            <div className="space-y-4">
-              <h4 className="font-bold text-white text-lg">تواصل معنا</h4>
-              <ul className="space-y-3">
-                <li className="flex items-center justify-end">
-                  <span className="ml-3">support@masarflow.com</span>
-                  <BsEnvelopeFill />
-                </li>
-                <li className="flex items-center justify-end">
-                  <span className="ml-3">+963 XXX XXX XXX</span>
-                  <BsWhatsapp />
-                </li>
-              </ul>
+            <div style={{ textAlign: 'center', marginBottom: '15px' }}>
+                <a href="/privacy-policy" style={{ color: '#A0AEC0', textDecoration: 'none', margin: '0 10px' }} className="hover:text-white">سياسة الخصوصية</a>
+                <a href="/terms-and-conditions" style={{ color: '#A0AEC0', textDecoration: 'none', margin: '0 10px' }} className="hover:text-white">الشروط والأحكام</a>
             </div>
-
-          </div>
-
-          <div className="mt-8 pt-8 border-t border-gray-700 text-sm">
-            <div className="text-center mb-4">
-                <Link href="/privacy-policy" className="mx-2 hover:text-white">سياسة الخصوصية</Link>
-                <Link href="/terms-and-conditions" className="mx-2 hover:text-white">الشروط والأحكام</Link>
-            </div>
-            <p className="text-center">© 2025 مسار فلو. جميع الحقوق محفوظة.</p>
-          </div>
+            <p className="text-center text-sm">© 2025 مسار فلو. جميع الحقوق محفوظة.</p>
         </footer>
         <Toaster />
       </body>

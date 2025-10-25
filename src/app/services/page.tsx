@@ -22,7 +22,7 @@ const services = [
 export default function ServicesPage() {
   return (
     <div className="bg-background text-foreground">
-      <section className="pt-32 pb-20 px-[5%]">
+      <section className="py-20 px-[5%]">
         <div className="text-center">
           <h1 className="text-4xl md:text-5xl font-bold font-headline">خدماتنا</h1>
           <p className="mt-4 text-muted-foreground max-w-3xl mx-auto">
