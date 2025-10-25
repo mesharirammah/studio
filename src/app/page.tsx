@@ -406,8 +406,6 @@ export default function Home() {
               <li><Link href="/services" className="hover:text-white">خدماتنا</Link></li>
               <li><a href="/#about-us" className="hover:text-white">من نحن</a></li>
               <li><a href="/#contact" className="hover:text-white">اتصل بنا</a></li>
-              <li><Link href="/privacy-policy" className="hover:text-white">سياسة الخصوصية</Link></li>
-              <li><Link href="/terms-and-conditions" className="hover:text-white">الشروط والأحكام</Link></li>
             </ul>
           </div>
 
@@ -427,8 +425,12 @@ export default function Home() {
 
         </div>
 
-        <div className="mt-8 pt-8 border-t border-gray-700 text-center text-sm">
-          <p>© 2025 مسار فلو. جميع الحقوق محفوظة.</p>
+        <div className="mt-8 pt-8 border-t border-gray-700 text-sm">
+          <div className="text-center mb-4">
+              <Link href="/privacy-policy" className="mx-2 hover:text-white">سياسة الخصوصية</Link>
+              <Link href="/terms-and-conditions" className="mx-2 hover:text-white">الشروط والأحكام</Link>
+          </div>
+          <p className="text-center">© 2025 مسار فلو. جميع الحقوق محفوظة.</p>
         </div>
       </footer>
     </>
