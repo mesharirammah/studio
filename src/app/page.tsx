@@ -227,115 +227,113 @@ export default function Home() {
 
         <section id="about-us" className="py-20 px-[5%] bg-white">
           <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold font-headline text-gray-800">
-                  من نحن
-              </h2>
-              <h3 className="text-2xl md:text-3xl font-bold font-headline text-gray-700 mt-8">
-                  شغفنا هو تبسيط تعقيدات عملك
-              </h3>
-              <p className="mt-4 text-gray-600 max-w-3xl mx-auto">
-                  تأسست 'مسار فلو' من شغف حقيقي بمساعدة الشركات على التحرر من العمليات الروتينية والتركيز على الابتكار. أنا هنا لأكون شريكك التقني الذي يفهم رؤيتك ويحولها إلى نظام عمل انسيابي وذكي.
-              </p>
+            <h2 className="text-3xl md:text-4xl font-bold font-headline text-gray-800">
+              من نحن
+            </h2>
           </div>
-
+          <div className="text-center mb-12">
+            <h3 className="text-2xl md:text-3xl font-bold font-headline text-gray-700">
+              شغفنا هو تبسيط تعقيدات عملك
+            </h3>
+            <p className="mt-4 text-gray-600 max-w-3xl mx-auto">
+              تأسست 'مسار فلو' من شغف حقيقي بمساعدة الشركات على التحرر من العمليات الروتينية والتركيز على الابتكار. أنا هنا لأكون شريكك التقني الذي يفهم رؤيتك ويحولها إلى نظام عمل انسيابي وذكي.
+            </p>
+          </div>
           <div className="max-w-4xl mx-auto mt-16 space-y-12">
-              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 text-right">
-                  <div className="text-primary flex-shrink-0">
-                      <Cpu size={48} />
-                  </div>
-                  <div>
-                      <h3 className="text-2xl font-bold font-headline text-gray-800 mb-2">أدوات للتمكين، لا للاستبدال</h3>
-                      <p className="text-gray-600">
-                          نؤمن بأن الأتمتة والذكاء الاصطناعي هي أدوات لتمكين فريقك، وليست بديلاً عنه. هدفنا هو تحرير طاقاتهم الإبداعية من خلال التخلص من المهام المتكررة، مما يفتح المجال أمام النمو الحقيقي.
-                      </p>
-                  </div>
+            <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 text-right">
+              <div className="text-primary flex-shrink-0">
+                <Cpu size={48} />
               </div>
-
-               <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 text-right">
-                  <div className="text-primary flex-shrink-0">
-                      <Users size={48} />
-                  </div>
-                  <div>
-                      <h3 className="text-2xl font-bold font-headline text-gray-800 mb-2">نعمل معك مباشرة</h3>
-                      <p className="text-gray-600">
-                          أعمل معك شخصياً لفهم تحدياتك الفريدة وأهدافك. لا توجد حلول جاهزة هنا، بل استراتيجيات مخصصة مصممة لتناسب احتياجات عملك بدقة.
-                      </p>
-                  </div>
+              <div>
+                <h3 className="text-2xl font-bold font-headline text-gray-800 mb-2">أدوات للتمكين، لا للاستبدال</h3>
+                <p className="text-gray-600">
+                  نؤمن بأن الأتمتة والذكاء الاصطناعي هي أدوات لتمكين فريقك، وليست بديلاً عنه. هدفنا هو تحرير طاقاتهم الإبداعية من خلال التخلص من المهام المتكررة، مما يفتح المجال أمام النمو الحقيقي.
+                </p>
               </div>
-
-              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 text-right">
-                  <div className="text-primary flex-shrink-0">
-                      <Handshake size={48} />
-                  </div>
-                  <div>
-                      <h3 className="text-2xl font-bold font-headline text-gray-800 mb-2">أكثر من مجرد أنظمة</h3>
-                      <p className="text-gray-600">
-                          هدفي ليس فقط بناء الأنظمة، بل بناء شراكة حقيقية. أقدم لك الدعم والاستشارة المستمرة لضمان أن الحلول التي نطورها تنمو وتتكيف مع تطور أعمالك.
-                      </p>
-                  </div>
+            </div>
+            <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 text-right">
+              <div className="text-primary flex-shrink-0">
+                <Users size={48} />
               </div>
+              <div>
+                <h3 className="text-2xl font-bold font-headline text-gray-800 mb-2">نعمل معك مباشرة</h3>
+                <p className="text-gray-600">
+                  أعمل معك شخصياً لفهم تحدياتك الفريدة وأهدافك. لا توجد حلول جاهزة هنا، بل استراتيجيات مخصصة مصممة لتناسب احتياجات عملك بدقة.
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 text-right">
+              <div className="text-primary flex-shrink-0">
+                <Handshake size={48} />
+              </div>
+              <div>
+                <h3 className="text-2xl font-bold font-headline text-gray-800 mb-2">أكثر من مجرد أنظمة</h3>
+                <p className="text-gray-600">
+                  هدفي ليس فقط بناء الأنظمة، بل بناء شراكة حقيقية. أقدم لك الدعم والاستشارة المستمرة لضمان أن الحلول التي نطورها تنمو وتتكيف مع تطور أعمالك.
+                </p>
+              </div>
+            </div>
           </div>
-
           <div className="text-center mt-20">
-              <p className="font-bold text-xl text-gray-800">مشاري الرماح</p>
-              <p className="text-gray-500">مؤسس مسار فلو</p>
+            <p className="font-bold text-xl text-gray-800">مشاري الرماح</p>
+            <p className="text-gray-500">مؤسس مسار فلو</p>
           </div>
-      </section>
+        </section>
 
-      <section id="contact" className="py-20 px-[5%] bg-background">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">احجز استشارتك المجانية</h2>
-          <p className="mt-4 text-muted-foreground max-w-2xl mx-auto">
-            املأ النموذج أدناه وسنتواصل معك قريباً، أو استخدم معلومات الاتصال المباشر.
-          </p>
-        </div>
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
-          <div className="space-y-6 text-center md:text-right">
-              <h3 className="text-2xl font-bold font-headline">أو تواصل مباشرة</h3>
-              <div className="flex flex-col items-center md:items-start gap-4">
-                <a href="mailto:support@masarflow.com" className="flex items-center gap-4 text-lg hover:text-primary transition-colors">
-                  <BsEnvelopeFill className="text-primary" size="1.5em" />
-                  <span>support@masarflow.com</span>
-                </a>
-                <a href="https://wa.me/963XXXXXXXXX" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-lg hover:text-primary transition-colors">
-                  <BsWhatsapp className="text-primary" size="1.5em" />
-                  <span>+963 XXX XXX XXX</span>
-                </a>
-              </div>
-              <p className="text-sm text-muted-foreground mt-4">نفضل استخدام الفورم للاستشارات التفصيلية.</p>
+        <section id="contact" className="py-20 px-[5%] bg-background">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold font-headline">احجز استشارتك المجانية</h2>
+            <p className="mt-4 text-muted-foreground max-w-2xl mx-auto">
+              املأ النموذج أدناه وسنتواصل معك قريباً، أو استخدم معلومات الاتصال المباشر.
+            </p>
           </div>
-          <div className="w-full">
-            <Card className="bg-card shadow-lg w-full">
-              <CardHeader className="text-center">
-                <CardTitle className="text-2xl font-bold">أرسل تفاصيل مشروعك</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <form className="space-y-6">
-                  <div>
-                    <label htmlFor="name-contact" className="block text-sm font-medium text-right mb-1">الاسم</label>
-                    <Input type="text" id="name-contact" name="name" required className="w-full" />
-                  </div>
-                  <div>
-                    <label htmlFor="email-contact" className="block text-sm font-medium text-right mb-1">البريد الإلكتروني</label>
-                    <Input type="email" id="email-contact" name="email" required className="w-full" />
-                  </div>
-                  <div>
-                    <label htmlFor="phone-contact" className="block text-sm font-medium text-right mb-1">رقم الهاتف (اختياري)</label>
-                    <Input type="tel" id="phone-contact" name="phone" className="w-full" />
-                  </div>
-                  <div>
-                    <label htmlFor="message-contact" className="block text-sm font-medium text-right mb-1">رسالة موجزة</label>
-                    <Textarea id="message-contact" name="message" rows={4} required className="w-full"></Textarea>
-                  </div>
-                  <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-bold">
-                    أرسل طلب الاستشارة
-                  </Button>
-                </form>
-              </CardContent>
-            </Card>
+          <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+            <div className="space-y-6 text-center md:text-right">
+                <h3 className="text-2xl font-bold font-headline">أو تواصل مباشرة</h3>
+                <div className="flex flex-col items-center md:items-start gap-4">
+                  <a href="mailto:support@masarflow.com" className="flex items-center gap-4 text-lg hover:text-primary transition-colors">
+                    <BsEnvelopeFill className="text-primary" size="1.5em" />
+                    <span>support@masarflow.com</span>
+                  </a>
+                  <a href="https://wa.me/963XXXXXXXXX" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-lg hover:text-primary transition-colors">
+                    <BsWhatsapp className="text-primary" size="1.5em" />
+                    <span>+963 XXX XXX XXX</span>
+                  </a>
+                </div>
+                <p className="text-sm text-muted-foreground mt-4">نفضل استخدام الفورم للاستشارات التفصيلية.</p>
+            </div>
+            <div className="w-full">
+              <Card className="bg-card shadow-lg w-full">
+                <CardHeader className="text-center">
+                  <CardTitle className="text-2xl font-bold">أرسل تفاصيل مشروعك</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <form action="https://formspree.io/f/movparoa" method="POST" className="space-y-6">
+                    <div>
+                      <label htmlFor="name-contact" className="block text-sm font-medium text-right mb-1">الاسم</label>
+                      <Input type="text" id="name-contact" name="name" required className="w-full" />
+                    </div>
+                    <div>
+                      <label htmlFor="email-contact" className="block text-sm font-medium text-right mb-1">البريد الإلكتروني</label>
+                      <Input type="email" id="email-contact" name="email" required className="w-full" />
+                    </div>
+                    <div>
+                      <label htmlFor="phone-contact" className="block text-sm font-medium text-right mb-1">رقم الهاتف (اختياري)</label>
+                      <Input type="tel" id="phone-contact" name="phone" className="w-full" />
+                    </div>
+                    <div>
+                      <label htmlFor="message-contact" className="block text-sm font-medium text-right mb-1">رسالة موجزة</label>
+                      <Textarea id="message-contact" name="message" rows={4} required className="w-full"></Textarea>
+                    </div>
+                    <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-bold">
+                      أرسل طلب الاستشارة
+                    </Button>
+                  </form>
+                </CardContent>
+              </Card>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
       </main>
 
       <footer className="bg-[#1A202C] text-gray-400 py-12 px-[5%]">
