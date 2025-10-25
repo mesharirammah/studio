@@ -32,7 +32,7 @@ export default function RootLayout({
   const isHomePage = isClient ? pathname === '/' : false;
 
   const headerClasses = cn(
-    "fixed top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
+    "fixed top-0 left-0 w-full py-3 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
     {
       'bg-transparent': isHomePage,
       'bg-white': !isHomePage,
@@ -167,8 +167,8 @@ export default function RootLayout({
             <hr style={{ borderColor: '#4A5568', margin: '30px 0 20px' }} />
 
             <div style={{ textAlign: 'center', marginBottom: '15px' }}>
-                <Link href="/privacy-policy" style={{ color: '#A0AEC0', textDecoration: 'none', margin: '0 10px' }} className="hover:text-white">سياسة الخصوصية</Link>
-                <Link href="/terms-and-conditions" style={{ color: '#A0AEC0', textDecoration: 'none', margin: '0 10px' }} className="hover:text-white">الشروط والأحكام</Link>
+                <Link href="/privacy-policy" className="text-gray-400 hover:text-white no-underline mx-2">سياسة الخصوصية</Link>
+                <Link href="/terms-and-conditions" className="text-gray-400 hover:text-white no-underline mx-2">الشروط والأحكام</Link>
             </div>
             <p className="text-center text-sm">© 2025 مسار فلو. جميع الحقوق محفوظة.</p>
         </footer>
