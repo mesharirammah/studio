@@ -22,12 +22,21 @@ export default function RootLayout({
 }>) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
-  const isHomePage = pathname === '/';
+  
+  const [isClient, setIsClient] = useState(false);
+  
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
+
+  const isHomePage = isClient ? pathname === '/' : false;
 
   const [lastScrollY, setLastScrollY] = useState(0);
   const [headerVisible, setHeaderVisible] = useState(true);
 
   useEffect(() => {
+    if (!isClient) return;
+
     const handleScroll = () => {
       if (isHomePage) {
         setHeaderVisible(true);
@@ -49,7 +58,7 @@ export default function RootLayout({
     return () => {
       window.removeEventListener('scroll', handleScroll);
     };
-  }, [lastScrollY, isHomePage]);
+  }, [lastScrollY, isHomePage, isClient]);
 
   return (
     <html lang="ar" dir="rtl">
