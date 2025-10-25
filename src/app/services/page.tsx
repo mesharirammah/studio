@@ -52,7 +52,7 @@ const services = [
       "حساب العائد المتوقع على الاستثمار (ROI).",
     ],
     icon: <ClipboardList className="w-12 h-12 text-primary" />,
-    image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/hJPwtZ2M/5.png",
     imageAlt: "Strategic planning session",
   },
 ];
