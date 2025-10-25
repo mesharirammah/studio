@@ -8,10 +8,11 @@ import Image from 'next/image';
 import { Toaster } from '@/components/ui/toaster';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle } from '@/components/ui/sheet';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
 import React from 'react';
 import { Separator } from '@/components/ui/separator';
 import { cn } from '@/lib/utils';
+import { BsEnvelopeFill, BsWhatsapp } from 'react-icons/bs';
 
 
 export default function RootLayout({
@@ -97,6 +98,62 @@ export default function RootLayout({
           </div>
         </header>
         {children}
+        <footer className="bg-[#1A202C] text-gray-400 py-12 px-[5%]">
+          <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-right">
+            
+            <div className="space-y-4">
+              <Image
+                src="https://i.ibb.co/4gRyhq0D/logo.png"
+                alt="Masar Flow Logo"
+                width={150}
+                height={35}
+                className="ml-auto"
+              />
+              <p className="text-sm">
+                مسار فلو: نحول المسارات المعقدة إلى انسيابية حقيقية.
+              </p>
+              <div className="flex justify-end space-x-4 space-x-reverse mt-4">
+                <a href="#" className="hover:text-white"><Facebook size={24} /></a>
+                <a href="#" className="hover:text-white"><Instagram size={24} /></a>
+                <a href="#" className="hover:text-white"><Twitter size={24} /></a>
+                <a href="#" className="hover:text-white"><Youtube size={24} /></a>
+              </div>
+            </div>
+
+            <div className="space-y-4">
+              <h4 className="font-bold text-white text-lg">روابط سريعة</h4>
+              <ul className="space-y-2">
+                <li><Link href="/" className="hover:text-white">الرئيسية</Link></li>
+                <li><Link href="/services" className="hover:text-white">خدماتنا</Link></li>
+                <li><a href="/#about-us" className="hover:text-white">من نحن</a></li>
+                <li><a href="/#contact" className="hover:text-white">اتصل بنا</a></li>
+              </ul>
+            </div>
+
+            <div className="space-y-4">
+              <h4 className="font-bold text-white text-lg">تواصل معنا</h4>
+              <ul className="space-y-3">
+                <li className="flex items-center justify-end">
+                  <span className="ml-3">support@masarflow.com</span>
+                  <BsEnvelopeFill />
+                </li>
+                <li className="flex items-center justify-end">
+                  <span className="ml-3">+963 XXX XXX XXX</span>
+                  <BsWhatsapp />
+                </li>
+              </ul>
+            </div>
+
+          </div>
+
+          <div className="mt-8 pt-8 border-t border-gray-700 text-sm">
+            <div className="text-center mb-4">
+                <Link href="/privacy-policy" className="mx-2 hover:text-white">سياسة الخصوصية</Link>
+                <Link href="/terms-and-conditions" className="mx-2 hover:text-white">الشروط والأحكام</Link>
+            </div>
+            <p className="text-center">© 2025 مسار فلو. جميع الحقوق محفوظة.</p>
+          </div>
+        </footer>
         <Toaster />
       </body>
     </html>
