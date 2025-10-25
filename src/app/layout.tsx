@@ -126,7 +126,6 @@ export default function RootLayout({
                         alt="Masar Flow Logo"
                         width={150}
                         height={35}
-                        style={{ height: '35px' }}
                     />
                     <p className="text-sm">
                         مسار فلو: نحول المسارات المعقدة إلى انسيابية حقيقية.
