@@ -39,7 +39,7 @@ const services = [
       "بناء لوحات تحكم تفاعلية (Dashboards).",
     ],
     icon: <Puzzle className="w-12 h-12 text-primary" />,
-    image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=2070&auto=format&fit=crop",
+    image: "https://i.ibb.co/Kxd42sp6/4.png",
     imageAlt: "Team working on integrated systems",
   },
   {
