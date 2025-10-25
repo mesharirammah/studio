@@ -406,6 +406,8 @@ export default function Home() {
               <li><Link href="/services" className="hover:text-white">خدماتنا</Link></li>
               <li><a href="/#about-us" className="hover:text-white">من نحن</a></li>
               <li><a href="/#contact" className="hover:text-white">اتصل بنا</a></li>
+              <li><Link href="/privacy-policy" className="hover:text-white">سياسة الخصوصية</Link></li>
+              <li><Link href="/terms-and-conditions" className="hover:text-white">الشروط والأحكام</Link></li>
             </ul>
           </div>
 
