@@ -2,13 +2,14 @@
 
 import { Button } from '@/components/ui/button';
 import { HeroSlideshow } from '@/components/hero-slideshow';
-import { Bot, BrainCircuit, Puzzle, ClipboardList, XCircle, CheckCircle2, BarChart, Boxes, Smile, Database, Cpu, Users, Handshake, Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
+import { Bot, BrainCircuit, Puzzle, ClipboardList, XCircle, CheckCircle2, BarChart, Boxes, Smile, Database, Cpu, Users, Handshake } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { BsEnvelopeFill, BsWhatsapp } from 'react-icons/bs';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
+import { Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
 
 export default function Home() {
   const heroImages = [
@@ -238,7 +239,7 @@ export default function Home() {
           </div>
 
           <div className="max-w-4xl mx-auto mt-16 space-y-12">
-              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 text-right">
                   <div className="text-primary flex-shrink-0">
                       <Cpu size={48} />
                   </div>
@@ -250,7 +251,7 @@ export default function Home() {
                   </div>
               </div>
 
-               <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+               <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 text-right">
                   <div className="text-primary flex-shrink-0">
                       <Users size={48} />
                   </div>
@@ -262,7 +263,7 @@ export default function Home() {
                   </div>
               </div>
 
-              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+              <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 text-right">
                   <div className="text-primary flex-shrink-0">
                       <Handshake size={48} />
                   </div>
