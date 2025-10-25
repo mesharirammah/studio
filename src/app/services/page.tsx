@@ -27,7 +27,7 @@ const services = [
       "المساعدة في إنجاز المهام المعقدة.",
     ],
     icon: <BrainCircuit className="w-12 h-12 text-primary" />,
-    image: "https://images.unsplash.com/photo-1620712943543-28278d6d5310?q=80&w=1974&auto=format&fit=crop",
+    image: "https://i.ibb.co/CK0DHq14/3.png",
     imageAlt: "Artificial intelligence brain",
   },
   {
