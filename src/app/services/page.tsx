@@ -58,8 +58,6 @@ const services = [
 ];
 
 export default function ServicesPage() {
-  const automationService = services[0];
-
   return (
     <div className="bg-background text-foreground" dir="rtl">
       {/* Hero Section */}
@@ -74,31 +72,32 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Service Detail Sections */}
-      <section className="py-16 px-[5%]">
-        <div className="max-w-6xl mx-auto">
-          {/* Service Block 1: Automation */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            <div className="text-right">
-              <h2 className="text-3xl font-bold font-headline mb-4">{automationService.title}</h2>
-              <p className="text-muted-foreground mb-6 text-lg">{automationService.description}</p>
-              <h3 className="text-xl font-bold mb-4">أهم الحلول:</h3>
-              <ul className="space-y-3 list-disc list-inside pr-4">
-                {automationService.solutions.map((solution, i) => (
-                  <li key={i} className="text-muted-foreground">{solution}</li>
-                ))}
-              </ul>
+      {/* Service Cards Section */}
+      <section className="py-20 px-[5%]">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-7xl mx-auto">
+          {services.map((service, index) => (
+            <div key={index} className="bg-card rounded-lg shadow-lg overflow-hidden flex flex-col">
+              <div className="relative h-60 w-full">
+                <Image
+                  src={service.image}
+                  alt={service.imageAlt}
+                  layout="fill"
+                  objectFit="cover"
+                  className="w-full h-full"
+                />
+              </div>
+              <div className="p-8 flex flex-col flex-grow">
+                <h2 className="text-2xl font-bold font-headline mb-4">{service.title}</h2>
+                <p className="text-muted-foreground mb-6 flex-grow">{service.description}</p>
+                <h3 className="text-xl font-bold mb-4">أهم الحلول:</h3>
+                <ul className="space-y-3 list-disc list-inside pr-4 text-muted-foreground">
+                  {service.solutions.map((solution, i) => (
+                    <li key={i}>{solution}</li>
+                  ))}
+                </ul>
+              </div>
             </div>
-            <div className="flex justify-center">
-              <Image
-                src={automationService.image}
-                alt={automationService.imageAlt}
-                width={500}
-                height={400}
-                className="rounded-lg shadow-xl object-cover"
-              />
-            </div>
-          </div>
+          ))}
         </div>
       </section>
 
