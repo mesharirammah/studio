@@ -1,5 +1,6 @@
 
 import * as React from 'react';
+import Link from 'next/link';
 
 export default function PrivacyPolicyPage() {
   return (
@@ -48,7 +49,7 @@ export default function PrivacyPolicyPage() {
             <h2 className="text-3xl font-bold pt-6 pb-2 border-b">8. التواصل معنا</h2>
             <p>إذا كان لديك أي أسئلة أو استفسارات بخصوص سياسة الخصوصية، يرجى التواصل معنا عبر:</p>
             <p><strong>البريد الإلكتروني:</strong> support@masarflow.com</p>
-            <p>أو من خلال <a href="/#contact" className="text-primary hover:underline">صفحة اتصل بنا</a></p>
+            <p>أو من خلال <Link href="/#contact" className="text-primary hover:underline">صفحة اتصل بنا</Link></p>
           </div>
         </div>
       </main>
