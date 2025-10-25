@@ -167,8 +167,8 @@ export default function RootLayout({
             <hr style={{ borderColor: '#4A5568', margin: '30px 0 20px' }} />
 
             <div style={{ textAlign: 'center', marginBottom: '15px' }}>
-                <a href="/privacy-policy" style={{ color: '#A0AEC0', textDecoration: 'none', margin: '0 10px' }} className="hover:text-white">سياسة الخصوصية</a>
-                <a href="/terms-and-conditions" style={{ color: '#A0AEC0', textDecoration: 'none', margin: '0 10px' }} className="hover:text-white">الشروط والأحكام</a>
+                <Link href="/privacy-policy" style={{ color: '#A0AEC0', textDecoration: 'none', margin: '0 10px' }} className="hover:text-white">سياسة الخصوصية</Link>
+                <Link href="/terms-and-conditions" style={{ color: '#A0AEC0', textDecoration: 'none', margin: '0 10px' }} className="hover:text-white">الشروط والأحكام</Link>
             </div>
             <p className="text-center text-sm">© 2025 مسار فلو. جميع الحقوق محفوظة.</p>
         </footer>
