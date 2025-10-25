@@ -31,38 +31,11 @@ export default function RootLayout({
 
   const isHomePage = isClient ? pathname === '/' : false;
 
-  const [lastScrollY, setLastScrollY] = useState(0);
-  const [headerVisible, setHeaderVisible] = useState(true);
-
-  useEffect(() => {
-    if (!isClient) return;
-
-    const handleScroll = () => {
-      const currentScrollY = window.scrollY;
-      if (isHomePage || currentScrollY < lastScrollY || currentScrollY <= 100) {
-        setHeaderVisible(true);
-      } else {
-        setHeaderVisible(false);
-      }
-      setLastScrollY(currentScrollY);
-    };
-
-    window.addEventListener('scroll', handleScroll, { passive: true });
-
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
-  }, [lastScrollY, isHomePage, isClient]);
-
-
   const headerClasses = cn(
-    "top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
+    "fixed top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
     {
-      'absolute bg-transparent': isHomePage,
-      'fixed bg-white': !isHomePage,
-      'transition-transform duration-300': !isHomePage,
-      '-translate-y-full': !isHomePage && !headerVisible,
-      'translate-y-0': !isHomePage && headerVisible,
+      'bg-transparent': isHomePage,
+      'bg-white': !isHomePage,
     }
   );
 
@@ -141,25 +114,24 @@ export default function RootLayout({
           </div>
         </header>
          )}
-        <main className={cn(pathname !== '/' && 'pt-28')}>
+        <main className={cn(pathname === '/' ? '' : 'pt-28')}>
           {children}
         </main>
         <footer style={{ backgroundColor: '#1A202C', color: '#A0AEC0' }} className="py-12 px-[5%]">
             <div className="max-w-7xl mx-auto grid gap-10" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))' }}>
                 
-                <div className="space-y-4 text-right">
+                <div className="space-y-4">
                     <Image
                         src="https://i.ibb.co/4gRyhq0D/logo.png"
                         alt="Masar Flow Logo"
                         width={150}
                         height={35}
-                        className="ml-auto"
                         style={{ height: '35px' }}
                     />
                     <p className="text-sm">
                         مسار فلو: نحول المسارات المعقدة إلى انسيابية حقيقية.
                     </p>
-                    <div className="flex justify-end gap-4 mt-5">
+                    <div className="flex gap-4 mt-5">
                         <a href="#" style={{ color: '#A0AEC0' }} className="hover:text-white"><Youtube size={24} /></a>
                         <a href="#" style={{ color: '#A0AEC0' }} className="hover:text-white"><Twitter size={24} /></a>
                         <a href="#" style={{ color: '#A0AEC0' }} className="hover:text-white"><Instagram size={24} /></a>
@@ -167,7 +139,7 @@ export default function RootLayout({
                     </div>
                 </div>
 
-                <div className="space-y-4 text-right">
+                <div className="space-y-4">
                     <h4 className="font-bold text-white text-lg">روابط سريعة</h4>
                     <ul className="space-y-2">
                         <li><Link href="/" className="hover:text-white" style={{ textDecoration: 'none' }}>الرئيسية</Link></li>
@@ -177,16 +149,16 @@ export default function RootLayout({
                     </ul>
                 </div>
 
-                <div className="space-y-4 text-right">
+                <div className="space-y-4">
                     <h4 className="font-bold text-white text-lg">تواصل معنا</h4>
                     <ul className="space-y-3">
-                        <li className="flex items-center justify-end">
-                            <span className="ml-3">support@masarflow.com</span>
+                        <li className="flex items-center gap-3">
                             <BsEnvelopeFill />
+                            <span>support@masarflow.com</span>
                         </li>
-                        <li className="flex items-center justify-end">
-                            <span className="ml-3">+963 XXX XXX XXX</span>
+                        <li className="flex items-center gap-3">
                             <BsWhatsapp />
+                            <span>+963 XXX XXX XXX</span>
                         </li>
                     </ul>
                 </div>
