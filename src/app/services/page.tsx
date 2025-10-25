@@ -14,7 +14,7 @@ const services = [
       "تصميم وتطبيق سير عمل ذكي (Workflows).",
     ],
     icon: <Bot className="w-12 h-12 text-primary" />,
-    image: "https://images.unsplash.com/photo-1555255707-c07969ad7200?q=80&w=1932&auto=format&fit=crop",
+    image: "https://i.ibb.co/Y7TwqY5/2.png",
     imageAlt: "Automation process flowchart",
   },
   {
