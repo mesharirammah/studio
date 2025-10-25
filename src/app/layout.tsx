@@ -9,7 +9,7 @@ import { Toaster } from '@/components/ui/toaster';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle } from '@/components/ui/sheet';
 import { Menu, X, Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
 import { BsEnvelopeFill, BsWhatsapp } from 'react-icons/bs';
@@ -20,9 +20,36 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const [open, setOpen] = React.useState(false);
+  const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const isHomePage = pathname === '/';
+
+  const [lastScrollY, setLastScrollY] = useState(0);
+  const [headerVisible, setHeaderVisible] = useState(true);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (isHomePage) {
+        setHeaderVisible(true);
+        return;
+      }
+      const currentScrollY = window.scrollY;
+      if (currentScrollY > lastScrollY && currentScrollY > 100) {
+        // Scrolling down, hide header
+        setHeaderVisible(false);
+      } else {
+        // Scrolling up, show header
+        setHeaderVisible(true);
+      }
+      setLastScrollY(currentScrollY);
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, [lastScrollY, isHomePage]);
 
   return (
     <html lang="ar" dir="rtl">
@@ -31,7 +58,10 @@ export default function RootLayout({
       <body className="font-body antialiased bg-background">
         <header className={cn(
           "absolute top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
-          isHomePage ? 'bg-transparent' : 'bg-white'
+          isHomePage ? 'bg-transparent' : 'bg-white',
+          !isHomePage && 'fixed transition-transform duration-300',
+          !isHomePage && !headerVisible && '-translate-y-full',
+          !isHomePage && headerVisible && 'translate-y-0'
         )}>
           <Link href="/">
             <Image
