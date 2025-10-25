@@ -1,5 +1,7 @@
 
+'use client';
 
+import * as React from 'react';
 import { Button } from '@/components/ui/button';
 import { HeroSlideshow } from '@/components/hero-slideshow';
 import { Bot, BrainCircuit, Puzzle, ClipboardList, XCircle, CheckCircle2, BarChart, Boxes, Smile, Database, Cpu, Users, Handshake } from 'lucide-react';
@@ -12,6 +14,8 @@ import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
 
 export default function Home() {
+  const [formStatus, setFormStatus] = React.useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
+
   const heroImages = [
     {
       src: 'https://i.ibb.co/zHh55nJL/hero-integration-jpg.jpg',
@@ -61,6 +65,33 @@ export default function Home() {
       solution: "نظام ذكي يستهدف العملاء المحتملين تلقائياً ويقلل التكاليف",
     },
   ];
+
+  const handleFormSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    setFormStatus('submitting');
+    const form = event.currentTarget;
+    const data = new FormData(form);
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: data,
+        headers: {
+          'Accept': 'application/json',
+        },
+      });
+
+      if (response.ok) {
+        setFormStatus('success');
+        form.reset();
+      } else {
+        setFormStatus('error');
+      }
+    } catch (error) {
+      setFormStatus('error');
+    }
+  };
+
 
   return (
     <>
@@ -308,27 +339,37 @@ export default function Home() {
                   <CardTitle className="text-2xl font-bold">أرسل تفاصيل مشروعك</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <form action="https://formspree.io/f/movparoa" method="POST" className="space-y-6">
-                    <div>
-                      <label htmlFor="name-contact" className="block text-sm font-medium text-right mb-1">الاسم</label>
-                      <Input type="text" id="name-contact" name="name" required className="w-full" />
+                  {formStatus === 'success' ? (
+                    <div className="text-center p-8">
+                      <h3 className="text-2xl font-bold text-green-600 mb-4">تم الإرسال بنجاح!</h3>
+                      <p>شكراً لك! تم إرسال طلب الاستشارة بنجاح وسنتواصل معك قريباً.</p>
                     </div>
-                    <div>
-                      <label htmlFor="email-contact" className="block text-sm font-medium text-right mb-1">البريد الإلكتروني</label>
-                      <Input type="email" id="email-contact" name="email" required className="w-full" />
-                    </div>
-                    <div>
-                      <label htmlFor="phone-contact" className="block text-sm font-medium text-right mb-1">رقم الهاتف (اختياري)</label>
-                      <Input type="tel" id="phone-contact" name="phone" className="w-full" />
-                    </div>
-                    <div>
-                      <label htmlFor="message-contact" className="block text-sm font-medium text-right mb-1">رسالة موجزة</label>
-                      <Textarea id="message-contact" name="message" rows={4} required className="w-full"></Textarea>
-                    </div>
-                    <Button type="submit" className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-bold">
-                      أرسل طلب الاستشارة
-                    </Button>
-                  </form>
+                  ) : (
+                    <form onSubmit={handleFormSubmit} action="https://formspree.io/f/movparoa" method="POST" className="space-y-6">
+                      <div>
+                        <label htmlFor="name-contact" className="block text-sm font-medium text-right mb-1">الاسم</label>
+                        <Input type="text" id="name-contact" name="name" required className="w-full" />
+                      </div>
+                      <div>
+                        <label htmlFor="email-contact" className="block text-sm font-medium text-right mb-1">البريد الإلكتروني</label>
+                        <Input type="email" id="email-contact" name="email" required className="w-full" />
+                      </div>
+                      <div>
+                        <label htmlFor="phone-contact" className="block text-sm font-medium text-right mb-1">رقم الهاتف (اختياري)</label>
+                        <Input type="tel" id="phone-contact" name="phone" className="w-full" />
+                      </div>
+                      <div>
+                        <label htmlFor="message-contact" className="block text-sm font-medium text-right mb-1">رسالة موجزة</label>
+                        <Textarea id="message-contact" name="message" rows={4} required className="w-full"></Textarea>
+                      </div>
+                      <Button type="submit" disabled={formStatus === 'submitting'} className="w-full bg-primary text-primary-foreground hover:bg-primary/90 font-bold">
+                        {formStatus === 'submitting' ? 'جارٍ الإرسال...' : 'أرسل طلب الاستشارة'}
+                      </Button>
+                      {formStatus === 'error' && (
+                        <p className="text-red-500 text-center mt-4">حدث خطأ. يرجى المحاولة مرة أخرى.</p>
+                      )}
+                    </form>
+                  )}
                 </CardContent>
               </Card>
             </div>
@@ -339,7 +380,6 @@ export default function Home() {
       <footer className="bg-[#1A202C] text-gray-400 py-12 px-[5%]">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-right">
           
-          {/* Right Column */}
           <div className="space-y-4">
             <Image
               src="https://i.ibb.co/4gRyhq0D/logo.png"
@@ -359,7 +399,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Middle Column */}
           <div className="space-y-4">
             <h4 className="font-bold text-white text-lg">روابط سريعة</h4>
             <ul className="space-y-2">
@@ -370,7 +409,6 @@ export default function Home() {
             </ul>
           </div>
 
-          {/* Left Column */}
           <div className="space-y-4">
             <h4 className="font-bold text-white text-lg">تواصل معنا</h4>
             <ul className="space-y-3">
