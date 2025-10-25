@@ -57,9 +57,9 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased bg-background">
         <header className={cn(
-          "absolute top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
-          isHomePage ? 'bg-transparent' : 'bg-white',
-          !isHomePage && 'fixed transition-transform duration-300',
+          "top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
+          isHomePage ? 'absolute bg-transparent' : 'fixed bg-white',
+          !isHomePage && 'transition-transform duration-300',
           !isHomePage && !headerVisible && '-translate-y-full',
           !isHomePage && headerVisible && 'translate-y-0'
         )}>
