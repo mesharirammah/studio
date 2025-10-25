@@ -64,11 +64,8 @@ export default function ServicesPage() {
       <section className="py-20 px-[5%] text-center bg-card">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold font-headline">
-            نقدّم حلولاً احترافية تجمع بين التقنية والإبداع، لتقود عملك بخطى واثقة نحو المستقبل
+            نحو حلول تُحدث الفرق
           </h1>
-          <p className="mt-6 text-lg md:text-xl text-muted-foreground">
-            نقدم مجموعة شاملة من الخدمات المصممة لتبسيط عملياتك، تعزيز قدرات فريقك، ووضعك على مسار النمو المستدام.
-          </p>
         </div>
       </section>
 
