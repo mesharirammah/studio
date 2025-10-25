@@ -44,7 +44,7 @@ export default function RootLayout({
       <head>
       </head>
       <body className="font-body antialiased bg-background">
-      {isClient && (
+      {isClient ? (
         <header className={headerClasses}>
           <Link href="/">
             <Image
@@ -113,7 +113,7 @@ export default function RootLayout({
             </Sheet>
           </div>
         </header>
-         )}
+         ) : null}
         <main className={cn(pathname === '/' ? '' : 'pt-28')}>
           {children}
         </main>
@@ -166,7 +166,7 @@ export default function RootLayout({
 
             <hr style={{ borderColor: '#4A5568', margin: '30px 0 20px' }} />
 
-            <div style={{ textAlign: 'center', marginBottom: '15px' }}>
+            <div className="text-center mb-[15px]">
                 <Link href="/privacy-policy" className="text-gray-400 hover:text-white no-underline mx-2">سياسة الخصوصية</Link>
                 <Link href="/terms-and-conditions" className="text-gray-400 hover:text-white no-underline mx-2">الشروط والأحكام</Link>
             </div>
