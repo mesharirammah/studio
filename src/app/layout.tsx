@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle } from '@/components/ui/sheet';
 import { Menu, X, Facebook, Instagram, Twitter, Youtube } from 'lucide-react';
 import React from 'react';
-import { Separator } from '@/components/ui/separator';
+import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
 import { BsEnvelopeFill, BsWhatsapp } from 'react-icons/bs';
 
@@ -21,6 +21,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const [open, setOpen] = React.useState(false);
+  const pathname = usePathname();
+  const isHomePage = pathname === '/';
 
   return (
     <html lang="ar" dir="rtl">
@@ -28,35 +30,36 @@ export default function RootLayout({
       </head>
       <body className="font-body antialiased bg-background">
         <header className={cn(
-          "absolute top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out bg-transparent"
+          "absolute top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
+          isHomePage ? 'bg-transparent' : 'bg-white shadow-md'
         )}>
           <Link href="/">
             <Image
-              src="https://i.ibb.co/4gRyhq0D/logo.png"
+              src={isHomePage ? "https://i.ibb.co/4gRyhq0D/logo.png" : "https://i.ibb.co/S4PyBSQH/Blue-and-Orange-Circle-Icon-Business-Logo.png"}
               alt="Masar Flow Logo"
-              width={150}
-              height={35}
+              width={isHomePage ? 150 : 100}
+              height={isHomePage ? 35 : 100}
               priority
             />
           </Link>
           <nav className="hidden md:flex gap-[35px]">
-            <Link href="/" className="text-lg text-white no-underline hover:text-primary transition-colors">
+            <Link href="/" className={cn("text-lg no-underline hover:text-primary transition-colors", isHomePage ? 'text-white' : 'text-black')}>
               الرئيسية
             </Link>
-            <Link href="/services" className="text-lg text-white no-underline hover:text-primary transition-colors">
+            <Link href="/services" className={cn("text-lg no-underline hover:text-primary transition-colors", isHomePage ? 'text-white' : 'text-black')}>
               خدماتنا
             </Link>
-            <a href="/#about-us" className="text-lg text-white no-underline hover:text-primary transition-colors">
+            <a href="/#about-us" className={cn("text-lg no-underline hover:text-primary transition-colors", isHomePage ? 'text-white' : 'text-black')}>
               من نحن
             </a>
-            <a href="/#contact" className="text-lg text-white no-underline hover:text-primary transition-colors">
+            <a href="/#contact" className={cn("text-lg no-underline hover:text-primary transition-colors", isHomePage ? 'text-white' : 'text-black')}>
               اتصل بنا
             </a>
           </nav>
           <div className="md:hidden">
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="text-white hover:bg-white/10">
+                <Button variant="ghost" size="icon" className={cn("hover:bg-white/10", isHomePage ? 'text-white' : 'text-black hover:bg-gray-100')}>
                   <Menu className="h-10 w-10" style={{ width: '36px', height: '36px' }} />
                   <span className="sr-only">Open Menu</span>
                 </Button>
@@ -97,7 +100,9 @@ export default function RootLayout({
             </Sheet>
           </div>
         </header>
-        {children}
+        <main className={cn(!isHomePage && 'pt-24')}>
+          {children}
+        </main>
         <footer className="bg-[#1A202C] text-gray-400 py-12 px-[5%]">
           <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-right">
             
