@@ -4,7 +4,7 @@ import * as React from 'react';
 export default function PrivacyPolicyPage() {
   return (
     <div className="bg-white text-gray-800" dir="rtl">
-      <main className="px-[5%] py-20" style={{ paddingTop: '150px', paddingBottom: '80px' }}>
+      <main className="px-[5%] py-20">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl font-bold mb-8 text-center">سياسة الخصوصية</h1>
           <div className="space-y-6 text-lg leading-relaxed">

@@ -31,7 +31,7 @@ export default function RootLayout({
       <body className="font-body antialiased bg-background">
         <header className={cn(
           "absolute top-0 left-0 w-full py-4 px-[5%] z-50 flex justify-between items-center transition-all duration-300 ease-in-out",
-          isHomePage ? 'bg-transparent' : 'bg-white shadow-md'
+          isHomePage ? 'bg-transparent' : 'bg-white'
         )}>
           <Link href="/">
             <Image
@@ -100,7 +100,7 @@ export default function RootLayout({
             </Sheet>
           </div>
         </header>
-        <main className={cn(!isHomePage && 'pt-24')}>
+        <main className={cn(pathname !== '/' && 'pt-28')}>
           {children}
         </main>
         <footer className="bg-[#1A202C] text-gray-400 py-12 px-[5%]">
