@@ -60,15 +60,6 @@ const services = [
 export default function ServicesPage() {
   return (
     <div className="bg-background text-foreground" dir="rtl">
-      {/* Hero Section */}
-      <section className="py-20 px-[5%] text-center bg-card">
-        <div className="max-w-4xl mx-auto">
-          <h1 className="text-4xl md:text-5xl font-bold font-headline">
-            نحو حلول تُحدث الفرق
-          </h1>
-        </div>
-      </section>
-
       {/* Service Cards Section */}
       <section className="py-20 px-[5%]">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-7xl mx-auto">
