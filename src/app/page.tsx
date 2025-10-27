@@ -3,7 +3,6 @@
 
 import * as React from 'react';
 import { Button } from '@/components/ui/button';
-import { HeroSlideshow } from '@/components/hero-slideshow';
 import { Bot, BrainCircuit, Puzzle, ClipboardList, XCircle, CheckCircle2, BarChart, Boxes, Smile, Database, Cpu, Users, Handshake } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -17,18 +16,9 @@ export default function Home() {
   const [formStatus, setFormStatus] = React.useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
 
   const heroImages = [
-    {
-      src: 'https://i.ibb.co/zHh55nJL/hero-integration-jpg.jpg',
-      alt: 'Integration',
-    },
-    {
-      src: 'https://i.ibb.co/TMV1T8gD/hero-automation-jpg.jpg',
-      alt: 'Automation',
-    },
-    {
-      src: 'https://i.ibb.co/KjXtckCg/hero-ai-jpg.jpg',
-      alt: 'AI',
-    },
+    '/images/banners/hero-integration.jpg',
+    '/images/banners/hero-automation.jpg',
+    '/images/banners/hero-ai.jpg',
   ];
 
   const comparisonData = [
@@ -97,9 +87,31 @@ export default function Home() {
     <>
       <main className="text-foreground">
         <section className="relative h-screen w-full flex items-center justify-center text-center text-white">
-          <HeroSlideshow images={heroImages} />
+          <div className="slideshow-container">
+            <div 
+              className="slide" 
+              style={{ 
+                backgroundImage: "url('/images/banners/hero-integration.jpg')", 
+                animationDelay: "0s" 
+              }}
+            />
+            <div 
+              className="slide" 
+              style={{ 
+                backgroundImage: "url('/images/banners/hero-automation.jpg')", 
+                animationDelay: "5s" 
+              }}
+            />
+            <div 
+              className="slide" 
+              style={{ 
+                backgroundImage: "url('/images/banners/hero-ai.jpg')", 
+                animationDelay: "10s" 
+              }}
+            />
+          </div>
           <div className="absolute inset-0 bg-black/60 z-10" />
-          <div className="relative z-20 px-4">
+          <div className="content-container relative z-20 px-4">
             <h1 className="text-4xl md:text-5xl font-bold font-headline">
               نظام عملك الجديد أكثر ذكاءً وأقل تعقيداً
             </h1>
@@ -246,11 +258,12 @@ export default function Home() {
             </div>
             <div className="flex justify-center items-center max-w-[450px] mx-auto">
                <Image
-                  src="https://i.ibb.co/dwDjMxRX/image.png"
-                  alt="Masar Flow Methodology"
+                  src="/images/banners/process-5-step.png"
+                  alt="Masar Flow 5-Step Methodology"
                   width={500}
                   height={500}
                   className="rounded-lg shadow-lg w-full"
+                  style={{ borderRadius: '10px' }}
                 />
             </div>
           </div>

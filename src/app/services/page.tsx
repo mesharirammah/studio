@@ -1,8 +1,19 @@
-
 import { Button } from "@/components/ui/button";
 import { Bot, BrainCircuit, Puzzle, ClipboardList } from 'lucide-react';
 import Link from "next/link";
 import Image from "next/image";
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'خدماتنا - حلول الأتمتة والذكاء الاصطناعي',
+  description: 'اكتشف خدمات مسار فلو المتكاملة: الأتمتة الذكية، الذكاء الاصطناعي التطبيقي، تصميم الأنظمة والتكامل، والاستشارات الاستراتيجية لتحويل عملياتك وزيادة كفاءة أعمالك.',
+  keywords: ['خدمات أتمتة', 'حلول ذكاء اصطناعي', 'روبوتات محادثة', 'تكامل الأنظمة', 'استشارات تقنية', 'تحليل البيانات'],
+  openGraph: {
+    title: 'خدمات مسار فلو - حلول الأتمتة والذكاء الاصطناعي',
+    description: 'اكتشف خدماتنا المتكاملة في الأتمتة الذكية والذكاء الاصطناعي لتحويل عملياتك وزيادة كفاءة أعمالك.',
+    url: 'https://www.masarflow.com/services',
+  },
+};
 
 const services = [
   {
@@ -14,8 +25,8 @@ const services = [
       "تصميم وتطبيق سير عمل ذكي (Workflows).",
     ],
     icon: <Bot className="w-12 h-12 text-primary" />,
-    image: "https://i.ibb.co/Y7TwqY5X/2.png",
-    imageAlt: "Automation process flowchart",
+    image: "/images/services/automation.png",
+    imageAlt: "خدمات الأتمتة الذكية - مسار فلو",
   },
   {
     title: "الذكاء الاصطناعي التطبيقي: أدوات ذكية لنتائج استثنائية",
@@ -27,8 +38,8 @@ const services = [
       "المساعدة في إنجاز المهام المعقدة.",
     ],
     icon: <BrainCircuit className="w-12 h-12 text-primary" />,
-    image: "https://i.ibb.co/CK0DHq14/3.png",
-    imageAlt: "Artificial intelligence brain",
+    image: "/images/services/ai.png",
+    imageAlt: "خدمات الذكاء الاصطناعي التطبيقي - مسار فلو",
   },
   {
     title: "تصميم الأنظمة والتكامل: اربط كل شيء في مكان واحد",
@@ -39,8 +50,8 @@ const services = [
       "بناء لوحات تحكم تفاعلية (Dashboards).",
     ],
     icon: <Puzzle className="w-12 h-12 text-primary" />,
-    image: "https://i.ibb.co/Kxd42sp6/4.png",
-    imageAlt: "Team working on integrated systems",
+    image: "/images/services/integration.png",
+    imageAlt: "خدمات تصميم الأنظمة والتكامل - مسار فلو",
   },
   {
     title: "الاستشارات الاستراتيجية: نبدأ بالفهم، ننتهي بالنتائج",
@@ -52,8 +63,8 @@ const services = [
       "حساب العائد المتوقع على الاستثمار (ROI).",
     ],
     icon: <ClipboardList className="w-12 h-12 text-primary" />,
-    image: "https://i.ibb.co/hJPwtZ2M/5.png",
-    imageAlt: "Strategic planning session",
+    image: "/images/services/strategy.png",
+    imageAlt: "خدمات الاستشارات الاستراتيجية - مسار فلو",
   },
 ];
 

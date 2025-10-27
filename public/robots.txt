@@ -1,0 +1,6 @@
+# robots.txt for Masar Flow
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://www.masarflow.com/sitemap.xml
